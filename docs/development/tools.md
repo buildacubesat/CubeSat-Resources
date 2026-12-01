@@ -229,7 +229,7 @@ Automation is where a small team buys back time, and the returns compound over a
 
 - **Automated functional tests.** A scripted test that runs in twenty minutes will be run after every change; a manual one that takes a day will be skipped under schedule pressure. This is the highest-return automation available to a CubeSat team. See [AIT – Functional and Integration Testing](ait.md#functional-and-integration-testing).
 - **Continuous integration** for firmware and ground software – build on every commit, run the host-based unit tests, flag regressions. Free for open repositories.
-- **Documentation CI.** This site is itself an example: MkDocs building from a Git repository on every push. The same pattern works for mission documentation, and it means the published document always matches the repository.
+- **Documentation CI.** This site is itself an example: [Zensical](https://zensical.org/) building from a Git repository on every push. The same pattern works for mission documentation, and it means the published document always matches the repository.
 - **Test data collection scripts.** Instrument the bench: log currents, temperatures and telemetry to a file automatically rather than by hand. Long-duration tests are only useful if the data is captured.
 - **Reproducible environments.** Containerized or scripted toolchain setup, so a new team member is productive in an hour and a build from three years ago still works. On a project with complete team turnover every few years, this is a reliability measure.
 - **Automated ground operations** – pass scheduling, tracking, decoding and ingest. See [Ground Segment – Automation and Operations](ground-segment.md#automation-and-operations).

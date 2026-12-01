@@ -8,6 +8,7 @@ copyright: Content dedicated to the public domain under <a href="https://creativ
 
 theme:
   name: material
+  variant: classic
   locale: en
   features:
     - navigation.tabs
@@ -51,8 +52,8 @@ markdown_extensions:
   - def_list
   - attr_list
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - toc:
       permalink: true
   - pymdownx.tasklist:
