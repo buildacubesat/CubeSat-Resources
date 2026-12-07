@@ -14,6 +14,8 @@ To add a resource:
 
 Alternatively, if you don't want to use git, you can submit your resource via this form: [Google Forms](https://forms.gle/KbrwNRWWMJXiBpk96).
 
+If you're affiliated with a resource you submit, please say so. Self-submissions are welcome, but they aren't credited in the contributors list.
+
 For problems with the site, [open an issue on GitHub](https://github.com/buildacubesat/CubeSat-Resources/issues).
 
 ### Citing Sources
