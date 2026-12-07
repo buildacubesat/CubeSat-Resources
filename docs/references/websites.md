@@ -31,6 +31,7 @@ Websites worth bookmarking: resource collections, development hubs, component ma
 - **[satsearch](https://satsearch.co/)** `Link` – Marketplace and search engine for space components, subsystems and services
 - **[SatCatalog](https://www.satcatalog.com/)** `Link` – Component catalog with datasheets and comparable specifications
 - **[CubeSatShop](https://www.cubesatshop.com/)** `Link` – Webshop aggregating readily available CubeSat components and subsystems
+- **[Resilios](https://resilios.com/)** `Link` – Marketplace for space components and materials with outgassing, TRL and radiation filters; includes a free NASA E595 outgassing checker
 <!-- CSR-RESOURCES:END ref-websites-component-sourcing -->
 
 ## Standards Bodies
