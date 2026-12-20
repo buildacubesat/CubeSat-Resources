@@ -69,7 +69,7 @@ Navigation determines the spacecraft's position, velocity, and time within a cho
 ### Onboard vs. ground-based
 
 - **Ground-based orbit determination** is the default for CubeSats with no pointing requirements. The US Space Surveillance Network tracks objects and publishes [TLEs](../references/glossary.md#tle); you propagate them on the ground and uplink what the spacecraft needs. Cheap, requires no hardware, and adequate for many missions.
-- **Onboard GNSS** gives the spacecraft its own position, velocity and time continuously, which is what makes autonomous operation possible. NASA's survey reports around **1.5 m position accuracy** as achievable with flight-proven small spacecraft GPS receivers.[^nasa-soa-gnc]
+- **Onboard [GNSS](../references/glossary.md#gnss)** gives the spacecraft its own position, velocity and time continuously, which is what makes autonomous operation possible. NASA's survey reports around **1.5 m position accuracy** as achievable with flight-proven small spacecraft GPS receivers.[^nasa-soa-gnc]
 - **Onboard propagation** – carrying an SGP4 propagator and a periodically uplinked TLE – is the pragmatic middle ground, and is what many missions actually fly. Accuracy degrades with time since the last uplink, typically from around a kilometer at [epoch](../references/glossary.md#epoch) to tens of kilometers after a couple of weeks.
 
 ### GNSS in space
@@ -161,7 +161,7 @@ Passive stabilization uses environmental forces and simple physics instead of ac
 - **Spin stabilization** uses gyroscopic stiffness to hold a spin axis inertially fixed. Requires spinning up, and constrains the spacecraft to one useful pointing direction.
 - **Aerodynamic stabilization** uses drag on deployed surfaces to weathervane the spacecraft into the velocity vector. Only effective at lower altitudes where there is enough atmosphere.
 
-The design consideration common to all of these: **passive methods must be designed in from the start**, because they depend on mass distribution, geometry and magnetic properties that are hard to change late. And they interact – a permanent magnet makes magnetorquer-based control much harder, and magnetic hysteresis material will damp your reaction wheels' authority too.
+The design consideration common to all of these: **passive methods must be designed in from the start**, because they depend on mass distribution, geometry and magnetic properties that are hard to change late. And they interact – a permanent magnet makes [magnetorquer](../references/glossary.md#magnetorquer)-based control much harder, and magnetic hysteresis material will damp your [reaction wheels](../references/glossary.md#reaction-wheel)' authority too.
 
 ## Attitude Sensors
 
@@ -385,7 +385,7 @@ Transition rules that repay themselves: enter detumble automatically above a rat
 
 ## Integrated ADCS Units: buy or build
 
-A complete commercial ADCS module is an appealing option and a substantial cost. NASA's survey puts integrated units at **0.002° to 5° pointing capability** at TRL 7–9, with representative systems including Blue Canyon's XACT-15 (0.003°/0.007°, 885 g, integrating star trackers, sun sensors, IMU, magnetometer and GPS), Arcsec's Arcus (0.1°, 715 g) and CubeSpace's CubeADCS (~70 arcsec, 260 g).[^nasa-soa-gnc]
+A complete commercial ADCS module is an appealing option and a substantial cost. NASA's survey puts integrated units at **0.002° to 5° pointing capability** at [TRL](../references/glossary.md#trl) 7–9, with representative systems including Blue Canyon's XACT-15 (0.003°/0.007°, 885 g, integrating star trackers, sun sensors, IMU, magnetometer and GPS), Arcsec's Arcus (0.1°, 715 g) and CubeSpace's CubeADCS (~70 arcsec, 260 g).[^nasa-soa-gnc]
 
 The trade:
 
