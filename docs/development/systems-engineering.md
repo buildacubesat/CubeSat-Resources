@@ -101,7 +101,7 @@ The CONOPS also feeds directly into [validation](#verification-and-validation-vv
 
 Some constraints propagate through everything and are worth identifying explicitly and early:
 
-- **Orbit** drives illumination, eclipse, thermal cases, radiation, contact opportunities and lifetime.
+- **Orbit** drives illumination, eclipse, thermal cases, radiation, contact opportunities and lifetime. See [Space Environment](space-environment.md).
 - **Payload** drives pointing, power, data volume and thermal.
 - **Downlink capacity** caps what the mission can return regardless of what it collects.
 - **Regulatory and provider constraints** arrive from outside and are not negotiable on your schedule. See [Requirements you do not get to write](#requirements-you-do-not-get-to-write).
