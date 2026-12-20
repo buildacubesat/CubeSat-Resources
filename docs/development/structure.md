@@ -329,6 +329,8 @@ Launch is short, violent, and the only time the structure is loaded in earnest. 
 - **Radiation** matters far more to electronics than to structure, but it does embrittle some polymers and darken optical coatings over time.
 - **Vacuum** drives the outgassing and cold-welding concerns already covered, and removes convection entirely from your thermal design.
 
+Erosion yields, dose behind a given wall thickness and the charging rules for isolated metal are on [Space Environment](space-environment.md).
+
 ---
 
 👉 **Please consider [contributing](../contributing.md)!**
