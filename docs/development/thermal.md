@@ -62,7 +62,7 @@ Your thermal design must keep every component within its **survival** range at a
 
 ### Typical ranges
 
-- **Industrial-grade electronics**: −40 to +85 °C operating. Most COTS CubeSat avionics.
+- **Industrial-grade electronics**: −40 to +85 °C operating. Most [COTS](../references/glossary.md#cots) CubeSat avionics.
 - **Batteries**: the binding constraint on almost every CubeSat. A representative commercial space pack specifies roughly **0 to 45 °C for charging** against a materially wider discharge window.[^satsearch-batteries] Charging a lithium cell below 0 °C plates metallic lithium on the anode – permanent, cumulative damage rather than a derate – which is why battery heaters are near-universal. Use your own cell's datasheet; the shape is universal but the numbers are not. See [EPS – Energy Storage](eps.md#energy-storage).
 - **Solar cells**: tolerant of wide swings, but output falls as they heat – the AZUR 3G30-Advanced loses **6.7 mV/°C on Vmp** and 6.2 mV/°C on Voc.[^azur-3g30] A panel in full sun can easily sit **40–60 °C above its cold-case temperature**, so string voltage has to be sized for the hot case. See [EPS – Cell technologies and efficiencies](eps.md#cell-technologies-and-efficiencies).
 - **Optical payloads and star trackers**: often the tightest requirements, both absolute and in terms of gradients and stability, because focus and alignment shift with temperature.
