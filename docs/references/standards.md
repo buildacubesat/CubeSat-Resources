@@ -8,7 +8,7 @@ A practical note: some of these are free, some are paywalled, and the ones that 
 
 <!-- CSR-RESOURCES:START ref-standards-cubesat-specs -->
 - **[CubeSat Design Specification Rev. 14.1](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf)** `PDF` – Cal Poly SLO. The baseline CubeSat specification: envelope and rail geometry, mass and center-of-mass limits, materials and anodizing, deployment switches, inhibits, and the 30-minute deployable and 45-minute RF quiet periods. Free
-- **[CubeSat Design Specification Rev. 13](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/56e9b62337013b6c063a655a/1458157095454/cds_rev13_final2.pdf)** `PDF` – The previous revision, still worth knowing because much older material (and some deployer documentation) quotes its figures, notably the 1.33 kg/U mass limit
+- **[CubeSat Design Specification Rev. 13](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/56e9b62337013b6c063a655a/1458157095454/cds_rev13_final2.pdf)** `PDF` – The previous revision, still worth knowing because much older material (and some deployer documentation) quotes its figures, notably the 1.33 kg/U mass limit. Free PDF
 - **[ISO 17981:2024 – Space systems: Cube satellite (CubeSat) interface](https://www.iso.org/standard/85136.html)** `Link` – International standard for CubeSat internal interfaces – component to component, platform to payload, umbilical connectors and commercial product datasheets. It explicitly does not cover the CubeSat-to-deployer interface, which stays with the CDS. Paywalled
 - **[Cal Poly CubeSat Program](https://www.cubesat.org/)** `Link` – The source for current CDS revisions and CubeSat program documentation
 <!-- CSR-RESOURCES:END ref-standards-cubesat-specs -->
@@ -68,7 +68,7 @@ Whatever the CDS says, the document that governs a CubeSat's mechanical and safe
 
 <!-- CSR-RESOURCES:START ref-standards-testing -->
 - **[ECSS-E-ST-10-03C Rev.1 – Space engineering: Testing](https://ecss.nl/wp-content/uploads/2022/05/ECSS-E-ST-10-03-Rev.1(31May2022).pdf)** `PDF` – Defines qualification, acceptance and protoflight approaches, environmental test types and the test sequence. Free PDF
-- **[NASA GEVS (GSFC-STD-7000)](https://standards.nasa.gov/standard/gsfc/gsfc-std-7000)** `Link` – General Environmental Verification Standard. The default environmental envelope for CubeSat campaigns without a specific launcher manifest; source of the widely quoted 14.1 Grms qualification level
+- **[NASA GEVS (GSFC-STD-7000)](https://standards.nasa.gov/standard/gsfc/gsfc-std-7000)** `Link` – General Environmental Verification Standard. The default environmental envelope for CubeSat campaigns without a specific launcher manifest; source of the widely quoted 14.1 Grms qualification level. Free
 - **[ISO 19683:2026 – Design qualification and acceptance tests of small spacecraft and units](https://www.iso.org/standard/86540.html)** `Link` – International standard specifically covering small spacecraft qualification and acceptance testing. Paywalled
 - **[NASA Goddard Outgassing Database](https://etd.gsfc.nasa.gov/capabilities/outgassing-database/)** `Link` – ASTM E595 total mass loss and collected volatile condensable material data for thousands of materials. The first place to check before selecting an adhesive, tape or printed part
 - **[NASA-HDBK-7004C – Force Limited Vibration Testing](https://experiorlabs.com/wp-content/uploads/2019/10/NASA-HDBK-7004C-Force-Limited-Vibration-Testing.pdf)** `PDF` – The reference on why unnotched base-drive vibration testing overtests at resonance, and how force limits and notches are derived. Free PDF
@@ -79,11 +79,11 @@ Whatever the CDS says, the document that governs a CubeSat's mechanical and safe
 
 <!-- CSR-RESOURCES:START ref-standards-communication -->
 - **[CCSDS Blue Books](https://ccsds.org/publications/bluebooks/)** `Link` – The full set of freely available recommended standards for space data systems
-- **[TM Space Data Link Protocol (CCSDS 132.0-B)](https://ccsds.org/Pubs/132x0b3.pdf)** `PDF` – Telemetry space data link protocol
-- **[TC Space Data Link Protocol (CCSDS 232.0-B)](https://ccsds.org/Pubs/232x0b4e1c1.pdf)** `PDF` – Telecommand space data link protocol
+- **[TM Space Data Link Protocol (CCSDS 132.0-B)](https://ccsds.org/Pubs/132x0b3.pdf)** `PDF` – Telemetry space data link protocol. Free PDF
+- **[TC Space Data Link Protocol (CCSDS 232.0-B)](https://ccsds.org/Pubs/232x0b4e1c1.pdf)** `PDF` – Telecommand space data link protocol. Free PDF
 - **[CCSDS 122.0-B-2 – Image Data Compression](https://ccsds.org/Pubs/122x0b2e1.pdf)** `PDF` – Lossy and lossless compression of two-dimensional single-band imagery, frame-based or push-broom. The one that applies to an ordinary CubeSat camera. Free PDF
-- **[CCSDS 123.0-B-2 – Low-Complexity Lossless and Near-Lossless Multispectral and Hyperspectral Image Compression](https://ccsds.org/Pubs/123x0b2e2c3.pdf)** `PDF` – Image compression standard designed for the exact problem CubeSat imaging payloads face
-- **[ECSS-E-ST-70-41C – Telemetry and telecommand packet utilization (PUS)](https://ecss.nl/standard/ecss-e-st-70-41c-rev-1-dir1-telecommand-and-telemetry-packet-utilization-review-12-december-2024-28-february-2025/)** `Link` – The European service-based standard for spacecraft telemetry and telecommand
+- **[CCSDS 123.0-B-2 – Low-Complexity Lossless and Near-Lossless Multispectral and Hyperspectral Image Compression](https://ccsds.org/Pubs/123x0b2e2c3.pdf)** `PDF` – Image compression standard designed for the exact problem CubeSat imaging payloads face. Free PDF
+- **[ECSS-E-ST-70-41C – Telemetry and telecommand packet utilization (PUS)](https://ecss.nl/standard/ecss-e-st-70-41c-rev-1-dir1-telecommand-and-telemetry-packet-utilization-review-12-december-2024-28-february-2025/)** `Link` – The European service-based standard for spacecraft telemetry and telecommand. Free, registration required
 - **[Cubesat Space Protocol (libcsp)](https://libcsp.github.io/libcsp/)** `Link` – The de facto CubeSat onboard networking protocol. Open source (MIT)
 - **[SpaceCAN (LibreCube)](https://librecube.gitlab.io/standards/spacecan/)** `Link` – Simplified redundant CAN bus standard for small spacecraft, derived from ECSS-E-ST-50-15C
 <!-- CSR-RESOURCES:END ref-standards-communication -->
