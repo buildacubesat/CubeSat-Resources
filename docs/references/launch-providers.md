@@ -39,7 +39,25 @@ The shape of the process is consistent across providers even where the commercia
 6. **A fit check**, usually in a test pod first and often in the flight deployer before delivery.
 7. **Delivery**, one to six months before launch depending on the provider and the route.
 
-<!-- NEEDS HUMAN VERIFICATION: The commercial terms of this process – deposit size, milestone payment structure, what a customer-side slip costs, and whether a booked slot can be moved to a later mission – are published by none of the providers surveyed and could not be sourced. They vary by provider and by contract. A first-hand account from someone who has signed one of these contracts would make this subsection considerably more useful than the procedural outline above. -->
+### Paying for the slot, and missing it
+
+Few providers publish their commercial terms, but two published schedules show the usual shape: a down payment of 10–15% and most or all of the price paid before launch.[^spaceflight-pricing][^ida-payments]
+
+| Payment due | Spaceflight's published schedule | "Typical industry schedule" for rideshare, IDA study for the US DoD |
+| --- | --- | --- |
+| Reservation or signing | 10% | 15% |
+| 24 months before launch | 30% | – |
+| 19 months before launch | 20% | – |
+| 13 months before launch | 20% | – |
+| 12 months before launch | – | 25% |
+| 7 months before launch | 15% | – |
+| 6 months before launch | – | 30% |
+| 3 months before launch | – | 30% |
+| Launch | 5% | – |
+
+Payments are fixed by date, not by your progress. In Spaceflight's schedule the 24-month payment falls due at signing for a later booking, so a team that books inside two years pays 40% up front. Treat both as illustrations: Spaceflight's page was last updated in 2021, and every broker sets its own terms.
+
+Missing the flight has a published price too. SpaceX's rideshare terms charge **5% of the contract price** for a rebooking made before eight months to launch and **10%** before three months; after that, no rebooking is offered. Payments are credited to a future SpaceX launch, not refunded, and a payload that is not ready with no rebooking agreed forfeits the full price.[^spacex-rideshare-terms] A broker may pass these terms through or add its own, such as an earlier integration deadline or a fee for a second integration campaign. Ask before signing.
 
 ### The things that catch teams out
 
@@ -169,3 +187,9 @@ Know a launch provider that belongs here? Please [contribute](../contributing.md
 [^ride]: RIDE!, [*About RIDE!*](https://www.ridespace.io/about). Free. Company timeline giving first platform prototype and a CNES contract in 2021, first brokerage contracts on Vega-C and SpaceX in 2022, and a first ESA contract in 2023 alongside framework agreements with Arianespace, Exotrail, CAS Space, Agnikul and Momentus. A self-published corporate source; the contract counts and network figures are the company's own and have not been independently checked.
 
 [^rideshare-market]: New Space Economy, ["Satellite Ridesharing Market Analysis 2026"](https://newspaceeconomy.ca/2026/02/27/satellite-ridesharing-market-analysis-2026/), February 2026. Free. Records Exolaunch managing 45 of the roughly 70 payloads on Transporter-14 in June 2025, and traces Transporter pricing from $5,000/kg with a 150 kg minimum in 2019 through a 50 kg minimum at $275,000 in October 2022 to $350,000 for 50 kg from Transporter-16 onward. Trade press rather than a primary source; the pricing figures agree with NASA's survey at the 50 kg entry point but the marginal per-kilogram rate is not independently confirmed.
+
+[^spaceflight-pricing]: Spaceflight Inc., [*Pricing*](https://www.spaceflightservices.com/pricing/), last modified August 2021. Free. Gives 10% at launch reservation, 30% at launch minus 24 months, 20% at L−19, 20% at L−13, 15% at L−7 and 5% at launch, and moves the L−24 payment to the signing of the Launch Service Agreement when launch is less than 24 months away.
+
+[^ida-payments]: Institute for Defense Analyses, [*Financing in the Commercial Marketplace: Pre-delivery Payments*](https://www.acq.osd.mil/asda/dpc/pcf/docs/finance-study/DoD%20Study%20Appendix%20G%20-%20J.pdf), IDA Paper P-21623, May 2021, appendices G–J. Free PDF. Gives a "typical industry schedule" for rideshare payloads of 15% at signing, 25% at L−12, 30% at L−6 and 30% at L−3 months, fixed by date rather than by milestone.
+
+[^spacex-rideshare-terms]: SpaceX, [*Rideshare Launch Services – Terms and Conditions*](https://storage.googleapis.com/rideshare-static/SpaceX_Rideshare_Terms_and_Conditions.pdf), read December 2026. Free PDF. Appendix A sets rebooking at 5% of the price before L−8 months and 10% before L−3 months, with no rebooking after L−3; payments are credited only to future SpaceX launch payments, additional payments are retained, and section D lets SpaceX retain the full price and additional payments if the payload is not ready and no rebooking is agreed.
