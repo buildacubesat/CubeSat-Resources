@@ -122,9 +122,9 @@ Three approaches, distinguished by what they are trying to prove:
 
 <!-- CSR-RESOURCES:START dev-ait-testing-standards -->
 - **[ECSS-E-ST-10-03C Rev.1 – Testing](https://ecss.nl/wp-content/uploads/2022/05/ECSS-E-ST-10-03-Rev.1(31May2022).pdf)** `PDF` – Freely available ECSS testing standard defining qualification, acceptance and protoflight approaches, test types and test sequence
-- **[NASA GEVS (GSFC-STD-7000)](https://standards.nasa.gov/standard/gsfc/gsfc-std-7000)** `Link` – General Environmental Verification Standard, the default environmental envelope for many CubeSat campaigns
+- **[NASA GEVS (GSFC-STD-7000)](https://standards.nasa.gov/standard/gsfc/gsfc-std-7000)** `Link` – General Environmental Verification Standard, the default environmental envelope for many CubeSat campaigns. Free
 - **[NASA-HDBK-7004C – Force Limited Vibration Testing](https://experiorlabs.com/wp-content/uploads/2019/10/NASA-HDBK-7004C-Force-Limited-Vibration-Testing.pdf)** `PDF` – The reference on why unnotched base-drive vibration testing overtests at resonance, and how force limits and notches are derived
-- **[Method for CubeSat Thermal-Vacuum Cycling Test Specification](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/ICES_2017_102.pdf)** `PDF` – ICES 2017 paper comparing thermal-vacuum requirements across five standards and proposing a tailoring method
+- **[Method for CubeSat Thermal-Vacuum Cycling Test Specification](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/ICES_2017_102.pdf)** `PDF` – ICES 2017 paper comparing thermal-vacuum requirements across five standards and proposing a tailoring method. Free PDF
 - **[ISO 19683:2026 – Design qualification and acceptance tests of small spacecraft and units](https://www.iso.org/standard/86540.html)** `Link` – International standard specifically covering small spacecraft qualification and acceptance testing. Paywalled
 <!-- CSR-RESOURCES:END dev-ait-testing-standards -->
 
