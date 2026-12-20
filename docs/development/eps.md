@@ -94,7 +94,7 @@ Generated power scales with the cosine of the angle between the panel normal and
 - A tumbling spacecraft averages far below its nominal figure, because faces spend much of their time edge-on or shadowed. Assume tumbling for the commissioning phase, because that is what you will actually have.
 - **[Eclipse fraction](../references/glossary.md#eclipse-fraction)** is 37–40% for low-[beta-angle](../references/glossary.md#beta-angle) LEO orbits across the 300–600 km band – roughly 35 minutes of eclipse, almost independent of altitude – and falls as the magnitude of the beta angle rises. Above a critical beta angle of β\* = arcsin(R_E / (R_E + h)) the orbit is sunlit continuously – roughly 70° at 400 km and 68° at 500 km. This is why dawn–dusk sun-synchronous orbits, which hold a high beta angle for much of the year, are so popular for power-hungry missions.
 - **Self-shadowing** by deployed panels, antennas and the body itself is easy to miss in a spreadsheet and obvious in a CAD-based illumination analysis. Do the analysis if your margin is thin.
-- **Albedo and [Earth IR](../references/glossary.md#earth-ir)** add a modest amount of extra input on nadir-facing panels. Nice to have; not something to rely on.
+- **[Albedo](../references/glossary.md#albedo) and [Earth IR](../references/glossary.md#earth-ir)** add a modest amount of extra input on nadir-facing panels. Nice to have; not something to rely on.
 
 ### Panel electrical design
 
@@ -347,14 +347,14 @@ Open-source options are usable and worth studying even if you buy:
 - **[Build a CubeSat EPS](https://codeberg.org/buildacubesat-project/bac-hardware/src/branch/main/eps)** `Link` – Another fully open-source CubeSat bus including power hardware, in development and not flown yet. Prototype hardware available for purchase
 <!-- CSR-RESOURCES:END dev-eps-open-source-eps -->
 
-The PyCubed paper is a useful read for the radiation question specifically: the team established a 10 krad(Si) TID threshold for a 300 km LEO mission, tested the ATSAMD51 microcontroller and its power MOSFETs past 35 krad, and found flash memory issues emerging around 16 krad while power and logic remained functional.[^pycubed] That is the kind of evidence that lets you use COTS parts defensibly rather than hopefully.
+The PyCubed paper is a useful read for the radiation question specifically: the team established a 10 krad(Si) [TID](../references/glossary.md#tid) threshold for a 300 km LEO mission, tested the ATSAMD51 microcontroller and its power MOSFETs past 35 krad, and found flash memory issues emerging around 16 krad while power and logic remained functional.[^pycubed] That is the kind of evidence that lets you use COTS parts defensibly rather than hopefully.
 
 ### Coupling with other subsystems
 
 - **Thermal.** Every watt consumed becomes heat, and the battery has the tightest temperature limits on the spacecraft. Power and thermal design converge or both fail. See [Thermal](thermal.md).
 - **Flight software.** Mode transitions are usually power-driven: state of charge crossing a threshold enters or exits safe mode. The thresholds, hysteresis and authority need to be agreed between EPS and software, not assumed. See [Flight Software – Modes](flight-software.md#modes-state-machines-and-autonomy).
 - **Comms.** Transmit power dominates the budget during passes, and the pass schedule is therefore a power-planning problem. See [Comms – Link Budget](comms.md#link-budget).
-- **ADCS.** Detumbling is power-hungry and happens exactly when generation is worst. Check that specific case explicitly. See [GNC](gnc.md).
+- **ADCS.** [Detumbling](../references/glossary.md#detumbling) is power-hungry and happens exactly when generation is worst. Check that specific case explicitly. See [GNC](gnc.md).
 
 ### Ground testing
 
