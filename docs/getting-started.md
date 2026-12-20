@@ -70,7 +70,7 @@ Formal programs use NASA's Pre-Phase A through Phase F or the ECSS equivalent. A
 - Assembly, Integration and Testing
 - Launch Campaign and Integration
 - Launch
-- Commissioning and Operations
+- [Commissioning](references/glossary.md#commissioning) and Operations
 - Disposal
 
 ### Milestones
@@ -128,7 +128,7 @@ Start looking for a ride early. It aligns you with your provider's requirements,
 
 - **Rideshare through an aggregator or broker** – Exolaunch, D-Orbit, ISILaunch, SEOPS and others buy capacity in bulk, supply the [deployer](references/glossary.md#deployer) and handle much of the interface work. For a first mission the broker's experience is worth as much as the slot.
 - **Dedicated small launchers** – Rocket Lab's Electron, Firefly's Alpha, ISRO's SSLV. More expensive per kilogram, but you choose the orbit and the schedule.
-- **[Orbital transfer vehicles](references/glossary.md#otv)** – when the available rideshare orbit is wrong for your mission.
+- **[Orbital transfer vehicles](references/glossary.md#otv)** – when the available [rideshare](references/glossary.md#rideshare) orbit is wrong for your mission.
 - **ISS deployment** – via NASA's CSLI, JAXA's J-SSOD or commercial providers. Deployment is at 51.6° into a 400–420 km orbit, so lifetime is short and disposal compliance easy, but the safety requirements are the strictest of any route.
 - **Free and subsidized programs** – [NASA CSLI](https://www.nasa.gov/kennedy/launch-services-program/cubesat-launch-initiative) for US educational and non-profit developers, [ESA Fly Your Satellite!](https://www.esa.int/Education/Educational_Satellites) for teams in ESA member states, and [UNOOSA Access to Space for All / KiboCUBE](https://www.unoosa.org/oosa/en/ourwork/access2space4all/index.html) more widely. Competitive and slow, but free. Apply early.
 
