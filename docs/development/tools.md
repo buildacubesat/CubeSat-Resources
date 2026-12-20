@@ -187,7 +187,7 @@ A power budget tracks energy consumption and generation across mission modes. Se
 
 ### Mass Budget Template
 
-- **[CubeSat Resources Mass Budget Template](https://docs.google.com/spreadsheets/d/1WSWPbPNYgs54KLPaoDrw7uAXzCtGm3vM/edit?usp=sharing)** – annotated spreadsheet with component-level mass tracking and form-factor limits for 1U through 12U, checked against the [CDS](../references/glossary.md#cds) 14.1 figure of 2 kg per U. Margin is applied per component according to how well the mass is known – 30% where the figure comes from a datasheet, down to 5% for a measured flight part – so the budget tightens as evidence accumulates rather than by decree. See [Systems Engineering – Margin philosophy](systems-engineering.md#margin-philosophy).
+- **[CubeSat Resources Mass Budget Template](https://docs.google.com/spreadsheets/d/1WSWPbPNYgs54KLPaoDrw7uAXzCtGm3vM/edit?usp=sharing)** – annotated spreadsheet with component-level mass tracking and form-factor limits for 1U, 1.5U, 2U, 3U, 6U and 12U, checked against the [CDS](../references/glossary.md#cds) 14.1 figure of 2 kg per U. Margin is applied per component according to how well the mass is known – 30% where the figure comes from a datasheet, down to 5% for a measured flight part – so the budget tightens as evidence accumulates rather than by decree. See [Systems Engineering – Margin philosophy](systems-engineering.md#margin-philosophy).
 
 ### RF Link Budget Template
 
