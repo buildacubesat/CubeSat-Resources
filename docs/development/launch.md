@@ -76,6 +76,14 @@ Working backwards from launch, a realistic ordering:
 - **1–6 months:** flight hardware delivered. This varies by provider and is the number to confirm early, because it is the deadline that counts – not launch day.
 - **Launch:** the spacecraft has been out of your hands for months and you may or may not be present.
 
+```mermaid
+flowchart LR
+  A["18–24 months before<br>Brokers, frequency coordination, export control"] --> B["12 months<br>Contract, deployer, ICD"]
+  B --> C["6–12 months<br>Safety data package, qualification evidence"]
+  C --> D["1–6 months<br>Hardware delivered"]
+  D --> E["Launch"]
+```
+
 **If the CubeSat is not ready, it does not fly.** The manifest does not wait.
 
 <!-- CSR-RESOURCES:START dev-launch-procurement -->
