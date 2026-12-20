@@ -39,6 +39,9 @@ The highest and lowest points of an orbit relative to the body being orbited –
 ### Atmospheric drag
 The force the residual atmosphere exerts on a spacecraft moving through it, and in [LEO](#leo) the perturbation that decides how long an orbit lasts. It grows with air density and with the square of velocity, and its effect on the orbit scales inversely with the [ballistic coefficient](#ballistic-coefficient). Density falls by a factor of three to eight per 100 km between 400 and 600 km, the larger factor at low solar activity, and at 500 km it is some 30 times higher at a strong [solar cycle](#solar-cycle) maximum than at a deep minimum. Drag lowers an orbit and, against intuition, speeds the spacecraft up: the orbit loses energy, the semi-major axis shrinks, orbital velocity rises, and the decay accelerates as it descends. Density comes from empirical models driven by [F10.7](#f107) and [Ap](#ap-index) – NRLMSIS, JB2008, DTM – whose own spread at fixed indices is 10–20%. See [orbital lifetime](#orbital-lifetime).
 
+### Atomic oxygen
+Single oxygen atoms, split from O₂ by solar ultraviolet light, and the most abundant species between about 180 and 650 km. A spacecraft meets them at orbital speed, with enough energy to break chemical bonds, so forward-facing polymers, carbon composites and some coatings erode over time while most metals and oxides do not. The loss is the material's erosion yield multiplied by the number of atoms arriving per unit area. See [Space Environment – Atomic Oxygen](../development/space-environment.md#atomic-oxygen).
+
 ### AX.25
 A data link layer protocol derived from the amateur X.25 standard, widely used in CubeSat UHF/VHF communications and compatible with amateur ground station networks such as [SatNOGS](#satnogs).
 
@@ -173,6 +176,9 @@ Reducing the spacecraft's body rotation rates after deployment, when it typicall
 
 ### Diffraction limit
 The finest detail an optical system can form at all, set by the aperture diameter and not by the detector. The Rayleigh criterion puts the angular resolution at **θ ≈ 1.22 λ/D** for wavelength λ and aperture D, which projected from orbit becomes a ground distance. It is routinely confused with [GSD](#ground-sample-distance-gsd), which is a sampling interval: an instrument is either pixel-limited, with pixels coarser than the optics can resolve, or diffraction-limited, with the optics blurring across several pixels. The **Q sampling factor**, Q = λ·N ÷ pixel pitch for [f-number](#f-number) N, expresses the balance in one number, and two conventions read it differently. For resolution, the detector dominates below about 0.4 and the optics above about 1, with both mattering between. For sampling, Q = 2 is where the detector samples the optics' finest detail at the Nyquist rate; below 2 some aliasing is possible, and well below 1 it becomes visible. Knowing which binds tells you whether to spend on focal length or on aperture. See [Payload – Imaging](../development/payload.md#imaging).
+
+### Displacement damage
+Cumulative radiation damage in which particles knock atoms out of a semiconductor's crystal lattice, as opposed to the ionization behind [TID](#tid). It is counted as particle fluence, not dose, and it is what degrades solar cells and optoelectronic parts over a mission. See [Space Environment – Radiation](../development/space-environment.md#radiation).
 
 ### DITL
 **Day-In-The-Life testing.** A full rehearsal in which the integrated spacecraft is run through a realistic 24-hour operational timeline – eclipse cycles, ground station passes, payload operations, housekeeping – with the real ground segment on the other end. Routinely finds problems no other test does, because it is the first time every element runs together at realistic timescales. See [AIT – Mission Simulation](../development/ait.md#mission-simulation).
@@ -645,6 +651,9 @@ The azimuth-elevation drive that keeps a directional ground antenna on a spacecr
 
 ## S
 
+### SAA
+**South Atlantic Anomaly.** The region over South America and the southern Atlantic Ocean where the Earth's magnetic field is weakest and trapped radiation reaches down to [LEO](#leo) altitudes. Spacecraft crossing it meet more energetic particles than anywhere else at the same altitude and a raised rate of [single-event effects](#see), which is why resets and memory errors plotted on a map cluster there. See [Space Environment – Radiation](../development/space-environment.md#radiation).
+
 ### Safe mode
 The fallback operating state a spacecraft enters autonomously when something goes wrong – as opposed to a [degraded mode](#degraded-mode), which carries on at reduced capability in a configuration the design planned for. Non-essential loads are [shed](#load-shedding), attitude control reduced to something power-positive or passive, battery charging, receiver listening and beacon transmitting. Safe mode must be reachable from every other mode, must be entered without ground intervention, and must be sustainable indefinitely – it is the state the mission is recovered *from*. See [Flight Software – Modes](../development/flight-software.md#modes-state-machines-and-autonomy).
 
@@ -656,6 +665,9 @@ Periodically reading through memory (or an SRAM-based FPGA's configuration) and 
 
 ### SDR
 **Software-Defined Radio.** A radio in which demodulation, filtering and decoding are performed in software on digitized samples rather than in fixed analog hardware. This makes one piece of hardware able to receive almost any waveform, which is why SDRs dominate CubeSat ground stations. Common devices range from the very low-cost RTL-SDR (the SatNOGS reference radio) through Airspy and Adalm-Pluto to [full-duplex](#duplex-half-full) USRP hardware.
+
+### SEE
+**Single-Event Effect.** Any fault caused by one energetic particle depositing charge in a device, as opposed to the cumulative damage of [TID](#tid) and [displacement damage](#displacement-damage). The family divides into non-destructive effects – [SEU](#seu), [SEFI](#sefi) and transients – and destructive ones such as [SEL](#sel), burnout and gate rupture. A single-event effect can occur on the first day in orbit, and shielding does little to prevent it. See [OBC](../development/obc.md#the-radiation-environment-and-why-it-shapes-everything).
 
 ### SEFI
 **Single-Event Functional Interrupt.** A radiation-induced fault that puts a device into a non-functional state – a hung processor, a corrupted control register, a peripheral that stops responding – without physically damaging it. Cleared by a reset, which is the main reason spacecraft carry layered [watchdogs](#watchdog).
@@ -740,7 +752,7 @@ An instruction sent from the ground to a spacecraft. Because the spacecraft cann
 A flexible conductive link that carries heat between two points while allowing them to move relative to one another, decoupling thermal and mechanical design. Typically copper or aluminum braid, or pyrolytic graphite sheet (PGS), which offers higher conductivity than either metal in the same geometry.
 
 ### TID
-**Total Ionizing Dose.** The cumulative radiation dose a component absorbs over a mission, measured in rad or gray (1 krad(Si) = 10 Gy). TID causes gradual parameter drift and eventual failure in semiconductors. A typical [LEO](#leo) CubeSat mission accumulates on the order of a few krad(Si) behind normal shielding, which is why carefully screened [COTS](#cots) parts are viable where they would not be in a higher-radiation orbit.
+**Total Ionizing Dose.** The cumulative radiation dose a component absorbs over a mission, measured in rad or gray (1 krad(Si) = 10 Gy). TID causes gradual parameter drift and eventual failure in semiconductors. A typical [LEO](#leo) CubeSat mission accumulates on the order of a few krad(Si) behind normal shielding, which is why carefully screened [COTS](#cots) parts are viable where they would not be in a higher-radiation orbit. See [Space Environment – Radiation](../development/space-environment.md#radiation).
 
 ### Time on air
 How long a packet actually occupies the channel, which for [LoRa](#lora) is considerably more than payload bits divided by bit rate. Preamble, explicit header, CRC and symbol-level rounding all add to it, and the symbol duration doubles with every step of [spreading factor](#spreading-factor), so a short packet at SF12 can sit on air for seconds. Low-data-rate optimization, mandatory at the highest spreading factors, lengthens it further. Time on air is what a regulatory or self-imposed [duty cycle](#duty-cycle) limit is measured against, and what sets a beacon's energy cost per transmission.
