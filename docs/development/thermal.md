@@ -18,6 +18,17 @@ A CubeSat in [LEO](../references/glossary.md#leo) sees three external heat input
 
 Internally, every watt the electronics consume becomes heat. On a small spacecraft this is not a rounding error. A 3U at 100 × 100 × 340.5 mm has about **0.16 m²** of external surface in total, so 6 W of internal dissipation is roughly 38 W/m² leaving the spacecraft – and radiation is the only route it has. That is the whole reason a CubeSat runs hot in sunlight and cold in eclipse with very little in between.
 
+```mermaid
+flowchart LR
+  S["Direct solar<br>about 1361 W/m²"] --> SC(["Spacecraft"])
+  A["Albedo<br>about 0.30 of solar"] --> SC
+  IR["Earth infrared<br>about 241 W/m²"] --> SC
+  Q["Internal dissipation"] --> SC
+  SC --> R["Radiated to space"]
+```
+
+The heat balance in one picture: three external inputs and the spacecraft's own dissipation go in, and radiation is the only way out. In eclipse the first two inputs drop to zero.
+
 ### Orbit and attitude effects
 
 - **Eclipse cycling** is the fundamental driver. In LEO the spacecraft passes into and out of Earth's shadow every 90–105 minutes, spending **37–40% of each orbit in eclipse** at low [beta angles](../references/glossary.md#beta-angle) across the 300–600 km band where most CubeSats fly. The more useful number is the duration, which barely moves: **35 to 36 minutes** at every altitude in that band, because a higher orbit trades a longer period against a smaller shadow. Size heaters against those 35 minutes. Each cycle is a full thermal transient.
