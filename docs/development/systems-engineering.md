@@ -42,7 +42,7 @@ Not every requirement comes from your objectives. A substantial fraction is levi
 
 - **The launch provider.** The [payload user guide](../references/glossary.md#payload-user-guide-pug) or deployer manual, and the [ICD](../references/glossary.md#icd) you sign against it, govern envelope, mass, center of mass, materials, [inhibits](../references/glossary.md#inhibit), environmental levels and the evidence you must deliver. The [CDS](../references/glossary.md#cds) is the common language; the payload user guide is the contract, and where they disagree the payload user guide wins. See [Structure – The launch provider always wins](structure.md#the-launch-provider-always-wins).
 - **Spectrum and licensing.** [IARU](../references/glossary.md#iaru) coordination, an [ITU](../references/glossary.md#itu) filing submitted through your national administration, and a transmit license. Lead times run to months and the outcome constrains the [comms](comms.md) design from the start. See [Qualification and Launch – Frequency licensing](launch.md#frequency-licensing).
-- **Debris and disposal.** Orbital lifetime limits, a debris assessment, and [passivation](../references/glossary.md#passivation) at end of mission. These bound your orbit choice and can force a deorbit device onto a spacecraft that had not budgeted for one. See [Qualification and Launch – Space debris mitigation](launch.md#space-debris-mitigation).
+- **Debris and disposal.** [Orbital lifetime](../references/glossary.md#orbital-lifetime) limits, a debris assessment, and [passivation](../references/glossary.md#passivation) at end of mission. These bound your orbit choice and can force a deorbit device onto a spacecraft that had not budgeted for one. See [Qualification and Launch – Space debris mitigation](launch.md#space-debris-mitigation).
 - **Your funder or institution.** Reporting, review gates, export control, and liability or insurance obligations under national space law.
 
 The practical consequence is that these documents belong in your hands *before* you baseline requirements. External requirements are the ones most often discovered late, and a requirement discovered at integration costs far more than the same requirement discovered in Phase A.
@@ -57,7 +57,7 @@ Being explicit about which you are doing prevents a lot of misallocated effort. 
 
 Both failure modes are common, and both are expensive.
 
-**Over-specification** is the more insidious. A pointing requirement of 0.1° when 1° would do can double the ADCS cost, add mass and power, and introduce a subsystem the team cannot debug. The most valuable question in requirements review is: *what actually breaks if this number were three times looser?* If the answer is "nothing", loosen it. See [GNC – Turning objectives into requirements](gnc.md#turning-objectives-into-requirements) for the classic case.
+**Over-specification** is the more insidious. A pointing requirement of 0.1° when 1° would do can double the [ADCS](../references/glossary.md#adcs) cost, add mass and power, and introduce a subsystem the team cannot debug. The most valuable question in requirements review is: *what actually breaks if this number were three times looser?* If the answer is "nothing", loosen it. See [GNC – Turning objectives into requirements](gnc.md#turning-objectives-into-requirements) for the classic case.
 
 **Under-specification** leaves gaps that get filled by whoever gets there first. If nobody specifies the thermal environment the payload must survive, the payload team will assume something, the thermal team will assume something else, and the disagreement surfaces in [AIT](ait.md).
 
@@ -135,7 +135,7 @@ An [ICD](../references/glossary.md#icd) is a **contract between two owners**, an
 
 ### Common interface failure modes
 
-- I²C address collisions between COTS boards. See [OBC – Interfaces and Buses](obc.md#interfaces-and-buses).
+- I²C address collisions between [COTS](../references/glossary.md#cots) boards. See [OBC – Interfaces and Buses](obc.md#interfaces-and-buses).
 - Assumed power sequencing that nobody wrote down.
 - Endianness and struct-packing mismatches between flight and ground software.
 - Mechanical interference discovered at integration because two CAD models were never merged.
