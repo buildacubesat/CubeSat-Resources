@@ -74,6 +74,16 @@ The conventional CubeSat implementation uses three physically distinct devices i
 - **Deployment switch B** – a second, independently located switch.
 - **RBF pin** – removed before flight, and a third independent break while present.
 
+```mermaid
+flowchart LR
+  B["Power source"] --> S1["Deployment switch A"]
+  S1 --> S2["Deployment switch B"]
+  S2 --> R["RBF pin"]
+  R --> H["Hazard: transmitter or deployable"]
+```
+
+The pattern as a power path: three physical breaks in series between the source and the hazard. The order of the three is illustrative.
+
 A latching relay can stand in for one of these. A timer cannot stand in for any of them (§2.3.7.2), and neither can anything that merely commands an inhibit – the NanoRacks wording is blunt: "A control for an inhibit (electrical or software) cannot be counted as an inhibit or power interrupt device."[^nrcsd] What matters to a reviewer is that you can draw the power path, show three physical breaks in it, and demonstrate that no single failure closes more than one.
 
 !!! warning "Your deployer may not count the RBF pin"
