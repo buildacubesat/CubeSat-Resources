@@ -90,7 +90,7 @@ An SBC – a Linux-capable applications processor with hundreds of MB of RAM –
 
 ## FPGAs and Programmable Logic
 
-FPGAs earn their place where you need deterministic, parallel, high-throughput processing: SDR baseband processing, image compression, sensor interfaces at rates a CPU cannot service, or custom high-speed payload interfaces.
+FPGAs earn their place where you need deterministic, parallel, high-throughput processing: [SDR](../references/glossary.md#sdr) baseband processing, image compression, sensor interfaces at rates a CPU cannot service, or custom high-speed payload interfaces.
 
 - **Flash-based FPGAs** (Microchip/Microsemi ProASIC3, IGLOO2, PolarFire) hold configuration in non-volatile flash cells, which are far less susceptible to configuration upsets. The usual choice for space.
 - **SRAM-based FPGAs** (much of the Xilinx/AMD range) hold configuration in SRAM, which *can* be upset by radiation – a bit flip changes the circuit itself, not just data. Usable, but requires **configuration [scrubbing](../references/glossary.md#scrubbing)**: continuously reading back and correcting the configuration memory.
@@ -193,7 +193,7 @@ Accurate time matters more than newcomers expect: telemetry is uninterpretable w
 - **Time sources.** The MCU's internal oscillator drifts badly with temperature. A dedicated **RTC with a temperature-compensated crystal** is much better. **[GNSS](../references/glossary.md#gnss)** gives absolute time to sub-microsecond accuracy when a fix is available. Ground stations can uplink time corrections at each pass.
 - **Drift.** An uncompensated crystal drifting 20 ppm accumulates about 1.7 seconds per day. Characterize your oscillator against temperature and correct in software.
 - **Resets destroy time.** An RTC without a backup supply loses time on every power cycle. Either give it one, or accept that time restarts and design telemetry so it remains interpretable – which means **carrying a monotonic boot counter and uptime alongside wall-clock time**, so events can always be ordered even when absolute time is unknown.
-- **Keep the RTC inside the launch rules.** An RTC is the one thing the CDS permits to stay powered through launch, and only within limits – isolated from the main power system, below 320 kHz, current-limited under 10 mA. See [Inhibits and HDRM – Inhibit Interaction with the EPS](inhibits-hdrm.md#inhibit-interaction-with-the-electrical-power-system-eps).
+- **Keep the RTC inside the launch rules.** An RTC is the one thing the [CDS](../references/glossary.md#cds) permits to stay powered through launch, and only within limits – isolated from the main power system, below 320 kHz, current-limited under 10 mA. See [Inhibits and HDRM – Inhibit Interaction with the EPS](inhibits-hdrm.md#inhibit-interaction-with-the-electrical-power-system-eps).
 - **Distribution.** Every subsystem timestamping with its own clock produces telemetry that cannot be correlated. Distribute time from one authority, or record the offsets.
 
 See [Flight Software – Timing, Scheduling, and Timekeeping](flight-software.md#timing-scheduling-and-timekeeping).
@@ -236,7 +236,7 @@ The current limitations are practical ones: power (an inference accelerator runn
 
 - I²C address collisions between COTS boards that each assumed they were alone on the bus.
 - Pull-up resistors fitted on several boards at once, so the effective bus pull-up is far too strong.
-- A ground loop between subsystems producing intermittent, temperature-dependent faults that appear only in TVAC.
+- A ground loop between subsystems producing intermittent, temperature-dependent faults that appear only in [TVAC](../references/glossary.md#tvac).
 - Firmware update procedures that were never tested through the flight comms path, only over a bench cable.
 - No way to recover a subsystem that boots into a bad state, because nothing can power-cycle it independently.
 
