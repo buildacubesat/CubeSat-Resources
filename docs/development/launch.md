@@ -159,7 +159,7 @@ For a first look at where a design sits against these rules, the BAC Orbital Lif
 - **[Guidance on Space Object Registration and Frequency Management for Small and Very Small Satellites (ITU)](https://storage.googleapis.com/cubesat-resources/resources/registration-and-frequency-management/handout-on-small-satellitese.pdf)** `PDF` – ITU handout introducing the two administrative processes every operator has to complete: registering the object with a national authority and securing frequency authorization. Free PDF
 - **[Handbook on Amateur and Amateur-Satellite Services (ITU-R, 2026 edition)](https://storage.googleapis.com/cubesat-resources/resources/dev-launch-registration-and-frequency-management/itu-handbook-amateur-amateur-satellite-2026.pdf)** `PDF` – ITU-R Handbook R-HDB-52, 2026 edition, covering the regulatory basis of the amateur and amateur-satellite services. Free PDF
 - **[Small Satellites Support (ITU-R)](https://www.itu.int/en/ITU-R/space/support/smallsat/Pages/default.aspx)** `Link` – ITU guidance on small satellite spectrum matters
-- **[IARU Amateur Satellite Frequency Coordination](https://www.iaru.org/on-the-air/satellites/)** `Link` – The coordination process for amateur-band satellite frequencies
+- **[IARU Amateur Satellite Frequency Coordination](https://www.iaru.org/reference/satellites/)** `Link` – The coordination process for amateur-band satellite frequencies
 - **[FCC 5-Year Rule for Deorbiting Satellites](https://www.fcc.gov/document/fcc-adopts-new-5-year-rule-deorbiting-satellites-0)** `Link` – FCC Report and Order requiring LEO satellite disposal within five years of mission completion
 <!-- CSR-RESOURCES:END dev-launch-registration-and-frequency-management -->
 
