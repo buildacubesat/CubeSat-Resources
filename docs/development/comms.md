@@ -158,6 +158,7 @@ The connectors between transceiver and antenna are derated like any other part. 
 
 <!-- CSR-RESOURCES:START dev-comms-transceivers -->
 - **[SatNOGS-COMMS (Libre Space Foundation)](https://www.libre.space/projects/satnogs-comms/)** `Link` – Open-source communications subsystem for CubeSats, developed alongside the SatNOGS ground station network
+- **[OpenLST](https://github.com/OpenLST/openlst)** `Link` – Planet's UHF low-speed transceiver, released as an open design in 2018: reference schematic and layout around the TI CC1110, bootloader and radio firmware for the 70 cm band, Python ground tools and a user's guide. The radio is the telemetry and command link on more than 100 Dove satellites. Open source (GPL-3.0)
 - **[EnduroSat UHF Transceiver II](https://www.endurosat.com/products/uhf-transceiver-ii/)** `Link` – Widely used COTS UHF transceiver for CubeSats
 - **[EnduroSat S-Band Transceiver](https://www.endurosat.com/products/s-band-transceiver/)** `Link` – Full-duplex S-band unit, 2025–2110 MHz up and 2200–2290 MHz down, 5–125 kbps
 - **[GomSpace NanoCom AX100](https://gomspace.com/product/nanocom-ax100/)** `Link` – Long-established UHF transceiver with extensive flight heritage
