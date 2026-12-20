@@ -6,6 +6,18 @@ Guidance, Navigation, and Control (GNC) is the set of systems that allow a space
 - **Navigation** – determining where the spacecraft is and how it is moving (position, velocity, and time)
 - **Control** – applying forces or torques to achieve and maintain the desired state
 
+```mermaid
+flowchart LR
+  G["Guidance<br>desired attitude"] --> CT["Control law"]
+  CT --> ACT["Actuators<br>magnetorquers, wheels"]
+  ACT --> DYN["Spacecraft dynamics<br>and disturbances"]
+  DYN --> SEN["Sensors<br>magnetometer, sun sensors, gyros"]
+  SEN --> EST["Estimation<br>attitude and rates"]
+  EST --> CT
+```
+
+The loop that the rest of this page takes apart block by block.
+
 Within this broader framework, **Attitude Determination and Control Systems (ADCS)** focus specifically on the spacecraft's **orientation** – how it is rotated in space and how that orientation is measured and controlled. On a CubeSat this is where nearly all the GNC effort goes: few small missions maneuver, but many need to point.
 
 This page covers all three functions, with the weight on ADCS: reference frames and orbits, sensors, actuators, control and estimation, disturbances, modes, the buy-or-build decision, integration and testing. Propulsion has [its own page](propulsion.md).
