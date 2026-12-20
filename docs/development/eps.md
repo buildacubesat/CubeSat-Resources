@@ -252,6 +252,22 @@ Two broad patterns dominate:
 
 Most CubeSats use both: an unregulated bus for high-power loads that have their own front end (transmitters, magnetorquers, heaters) and regulated rails for logic.
 
+```mermaid
+flowchart LR
+  SA["Solar panels"] --> MPPT["MPPT and charge control"]
+  MPPT --> BUS(["Unregulated battery bus"])
+  BAT["Battery pack and protection"] <--> BUS
+  BUS --> INH["Inhibits"]
+  INH --> AO["Always-on domain"]
+  INH --> SW1["Switched, current-limited channels"]
+  INH --> REG["3.3 V and 5 V regulators"]
+  REG --> SW2["Switched, current-limited channels"]
+  SW1 --> HP["High-power loads"]
+  SW2 --> LG["Logic loads"]
+```
+
+A typical arrangement that combines both patterns. The sections below cover each block: [switching and protection](#power-switching-and-protection), the [always-on domain](#practical-distribution-concerns) and the [inhibits](#inhibits-and-deployment-safety).
+
 Higher bus voltages (12 V, 28 V) start to make sense at 6U and above, where currents on a 3.3 V rail become inconveniently large. Below that, the [harness](../references/glossary.md#harness) losses rarely justify the extra conversion.
 
 ### Practical distribution concerns
