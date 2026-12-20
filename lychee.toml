@@ -1,0 +1,10 @@
+# Link check settings, used by .github/workflows/link-check.yml.
+# Run locally: lychee 'docs/**/*.md' README.md
+
+no_progress = true
+timeout = 30
+max_retries = 3
+retry_wait_time = 10
+
+# 403 and 429 are mostly bot walls and rate limits, not dead links.
+accept = ["200..=299", "403", "429"]
