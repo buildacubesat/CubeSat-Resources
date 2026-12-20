@@ -7,6 +7,8 @@ Recorded lecture series, channels worth subscribing to, and single videos that e
 <!-- CSR-RESOURCES:START ref-videos-lecture-series -->
 - **[KiboCUBE Academy](https://www.unoosa.org/oosa/en/ourwork/access2space4all/KiboCUBE_Academy_Webinars.html)** `Link` – UNOOSA/JAXA lecture series with recorded video and slides covering CubeSat mission design, subsystems, testing and operations. The most complete free CubeSat video course available
 - **[Open Source CubeSat Workshop talks](https://community.libre.space/c/oscw/28)** `Link` – Recorded talks from the annual open-source CubeSat workshop organized by the Libre Space Foundation
+- **[NASA Small Spacecraft Community of Practice webinars](https://www.nasa.gov/smallsat-institute/community-of-practice/)** `Link` – Public webinar series from NASA's Small Spacecraft Systems Virtual Institute, each posted with its recording and slides. Especially useful for the lessons-learned talks from flown missions, among them LLITED, Big Red Sat-1, [SBUDNIC](missions.md) and the end-of-life operations of four BEESAT CubeSats. Free
+- **[CubeSat Developers Workshop recordings](https://www.youtube.com/channel/UCENz0fNHsDR8Kz3jM6C_VWw)** `Link` – Videos of past editions of the Cal Poly workshop, on the channel that [cubesat.org](https://www.cubesat.org/collaborate) links as its own archive. For the older years, the [comprehensive proceedings index](https://klofas.com/comprehensive.html) at klofas.com links slides and video talk by talk up to 2017
 <!-- CSR-RESOURCES:END ref-videos-lecture-series -->
 
 ## YouTube Channels
