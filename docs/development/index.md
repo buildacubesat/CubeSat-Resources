@@ -5,6 +5,9 @@ The engineering content of this site, one page per subsystem or activity, listed
 [**Systems Engineering**](systems-engineering.md)  
 Mission-level design, requirements, interfaces, budgets, and tradeoffs across the entire CubeSat lifecycle. Read this one first.
 
+[**Space Environment**](space-environment.md)  
+What the orbit does to a CubeSat: drag and solar activity, atomic oxygen, radiation, charging and debris, and how to put numbers on a mission.
+
 [**Structure**](structure.md)  
 Frames, materials, fasteners, the board stack, mass properties, deployables and structural analysis for structural integrity and deployer compatibility.
 
