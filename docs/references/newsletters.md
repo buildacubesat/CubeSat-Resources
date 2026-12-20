@@ -18,6 +18,7 @@ Newsletters and mailing lists that keep you current on CubeSats, small satellite
 ## CubeSat-specific
 
 <!-- CSR-RESOURCES:START ref-newsletters-cubesat -->
+- **[AMSAT News Service (ANS)](https://www.amsat.org/category/amsat-news-service)** `Link` – Weekly bulletin from AMSAT, the Radio Amateur Satellite Corporation, on amateur radio in space: launches, satellite status and operations, and ARISS school contacts. Many of the satellites it follows are university CubeSats on amateur bands. Read it on the web or join the [ANS mailing list](https://mailman.amsat.org/postorius/lists/ans.amsat.org/). Free
 - **[CubeSat Resources monthly update](https://buttondown.com/buildacubesat#subscribe-form)** `Link` – This site's own newsletter, sent from the Build a CubeSat project: one email a month listing what was added or changed here. Free
 <!-- CSR-RESOURCES:END ref-newsletters-cubesat -->
 
