@@ -97,7 +97,7 @@ A workable order, each step building on the last:
 Rules that keep commissioning from creating its own anomalies:
 
 - **One change per pass**, and wait to see its effect before the next.
-- **Define the exit criterion for each step before starting it.** "ADCS commissioned" should mean a list of measured values.
+- **Define the exit criterion for each step before starting it.** "[ADCS](../references/glossary.md#adcs) commissioned" should mean a list of measured values.
 - **Leave a way back.** Every step that enables something has a tested command that disables it.
 - **Close with a review.** Write down what was measured, what differs from the pre-launch models and which procedures changed. That record is the baseline every later anomaly is compared against.
 
