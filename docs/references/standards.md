@@ -99,6 +99,17 @@ Whatever the CDS says, the document that governs a CubeSat's mechanical and safe
 - **[GSFC-STD-1000 Rev H – Rules for the Design, Development, Verification, and Operation of Flight Systems](https://standards.nasa.gov/sites/default/files/standards/GSFC/H/0/GSFC-STD-1000RevH_Approved.pdf)** `PDF` – Goddard's design rules, including the table that sets separate mass, power, propellant and link margins per project phase. Free PDF
 <!-- CSR-RESOURCES:END ref-standards-systems-engineering -->
 
+## Space environment
+
+What the orbit exposes a spacecraft to, and how to calculate it. How these apply to a CubeSat is on [Space Environment](../development/space-environment.md).
+
+<!-- CSR-RESOURCES:START ref-standards-space-environment -->
+- **[ECSS-E-ST-10-04C Rev.1 – Space environment](https://ecss.nl/standard/ecss-e-st-10-04c-rev-1-space-environment-15-june-2020/)** `Link` – The European standard that defines the natural environment for all space regimes – atmosphere, plasma, radiation, meteoroids and debris – and the models to use for each, 15 June 2020. Free, registration required
+- **[ECSS-E-ST-10-12C – Methods for the calculation of radiation received and its effects, and a policy for design margins](https://ecss.nl/standard/ecss-e-st-10-12c-methods-for-the-calculation-of-radiation-received-and-its-effects-and-a-policy-for-design-margins/)** `Link` – How to calculate what a spacecraft receives and how much margin to hold, 15 November 2008 with a 2017 corrigendum. The companion handbook is ECSS-E-HB-10-12A. Free, registration required
+- **[NASA-HDBK-4002B – Mitigating In-Space Charging Effects, A Guideline](https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2022-06-07-NASA-HDBK-4002B-Approved.pdf)** `PDF` – Surface and internal charging, the orbits where each occurs, including polar LEO, and the design rules against them, June 2022. Free PDF
+- **[NASA-STD-4005A – Low Earth Orbit Spacecraft Charging Design Standard](https://standards.nasa.gov/standard/NASA/NASA-STD-4005)** `Link` – Plasma interactions with power systems above 55 V at 200–1000 km and low to middle latitudes. Free PDF
+<!-- CSR-RESOURCES:END ref-standards-space-environment -->
+
 ## Space debris mitigation
 
 Disposal rules now reach into CubeSat design, and they come in layers: international guidelines, the standards that turn them into requirements, and the national or agency rules that bind a particular mission. Which of them applies to you depends on who licenses and who procures the mission – see [Qualification and Launch – Space debris mitigation](../development/launch.md#space-debris-mitigation).
