@@ -279,7 +279,7 @@ NASA's survey summarizes the small spacecraft range as **0.00023 to 0.3 Nm** pea
 
 Generate torque by interacting with Earth's magnetic field. They are simple, robust, and power-efficient, but provide **limited control authority** and depend on the local magnetic field.
 
-The governing relation is **τ = m × B**: torque equals the commanded magnetic dipole crossed with the local field. NASA's survey summarizes small spacecraft units at **0.15 to 15 A·m²**, with ZARM's MT0.2-1 (0.2 A·m², 12 g) near the bottom of the range; as with reaction wheels, the chapter's component table runs past its own summary, listing Rocket Lab's TQ-40 at **48 A·m²** and 825 g.[^nasa-soa-gnc] As with the wheels, the component table and the manufacturer's datasheet are the figures to design against.
+The governing relation is **τ = m × B**: torque equals the commanded magnetic dipole crossed with the local field. NASA's survey summarizes small spacecraft units at **0.15 to 15 A·m²**, with ZARM's MT0.2-1 (0.2 A·m², 12 g) near the bottom of the range; as with reaction wheels, the chapter's component table runs past its own summary, listing Rocket Lab's TQ-40 at **48 A·m²** and 825 g.[^nasa-soa-gnc] That is the peak at 34 V; the datasheet gives **42 A·m²** nominal at 28 V.[^tq40] As with the wheels, the component table and the manufacturer's datasheet are the figures to design against, at the voltage you will actually drive the actuator with.
 
 The cross product is the whole story:
 
@@ -427,6 +427,8 @@ Commission incrementally: confirm sensor data is sane before enabling any actuat
 👉 **Please consider [contributing](../contributing.md)!**
 
 [^nasa-soa-gnc]: NASA Small Spacecraft Systems Virtual Institute, [*State of the Art in Small Spacecraft Technology*, Chapter 5: Guidance, Navigation and Control](https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/) (revision dated 7 May 2026). Open access. Source for sensor accuracies (sun sensors 0.01–5°, magnetometers ~0.25°, star trackers 2–30 arcsec), actuator performance, integrated ADCS pointing capability, and representative vendors. Note that the chapter's summary table and its component tables do not agree at the top of the range: the summary gives 0.0005–8 Nms for reaction wheels and 0.15–15 A·m² for magnetorquers, while the component tables list the Blue Canyon RW16 at 16 Nms and the Rocket Lab TQ-40 at 48 A·m². The summary ranges are best read as describing the bulk of the market rather than its limits; where they conflict, the component tables and the manufacturers' current datasheets are the figures to trust.
+
+[^tq40]: Sinclair Interplanetary (now part of Rocket Lab), [*TQ-40 Magnetic Torquer* datasheet](https://satcatalog.s3.amazonaws.com/components/170/SatCatalog_-_Sinclair_Interplanetary_-_TQ-40_-_Datasheet.pdf?lastmod=20210708031242), archived by SatCatalog. Free PDF. Gives 42 A·m² nominal at 28 V, 48 A·m² maximum at 34 V and a mass of 825 g.
 
 [^carletta]: Stefano Carletta, Paolo Teofilatto and M. Salim Farissi, ["Design and Numerical Validation of an Algorithm for the Detumbling and Angular Rate Determination of a CubeSat Using Only Three-Axis Magnetometer Data"](https://onlinelibrary.wiley.com/doi/10.1155/2018/9768475), *International Journal of Aerospace Engineering*, 2018, Article ID 9768475. Open access. Reports rotational kinetic energy reduced by two orders of magnitude "in less than 1 orbital period, within roughly 4500 seconds" for a 3U CubeSat limited to a 0.3 A·m² dipole, with angular rate errors within ±0.2°/s.
 
