@@ -38,7 +38,7 @@ Used by most university and research missions, under IARU coordination. Two thin
 
 These require a spectrum authorization from your national regulator, which files with the [ITU](../references/glossary.md#itu) on your behalf. Slower, more expensive, and with a risk of not getting what you asked for – start at least 18 months out.
 
-- **S-band, 2025–2110 MHz up / 2200–2290 MHz down** – the space operation and space research allocations, and the conventional home for higher-rate TT&C. A typical COTS CubeSat S-band transceiver works across exactly this pair.[^endurosat-sband]
+- **S-band, 2025–2110 MHz up / 2200–2290 MHz down** – the space operation and space research allocations, and the conventional home for higher-rate TT&C. A typical [COTS](../references/glossary.md#cots) CubeSat S-band transceiver works across exactly this pair.[^endurosat-sband]
 - **X-band, 8025–8400 MHz down** – the Earth exploration-satellite allocation, and where data-intensive imaging missions downlink.
 - **Ka-band, 26–40 GHz** – rare on CubeSats because of the pointing precision and power required, but demonstrated: NASA's ISARA reflectarray mission exceeded 100 Mbps.[^nasa-soa-comms]
 
@@ -62,7 +62,7 @@ Usable throughput is always well below the physical-layer rate once framing, for
 
 A **[link budget](../references/glossary.md#link-budget)** accounts for every gain and loss between transmitter and receiver, and tells you whether the link closes with margin. It is the single most important design tool in CubeSat communications, and it couples directly to the power budget, the antenna design and the pointing requirement.
 
-A basic budget includes transmit power, transmit antenna gain, free-space path loss, atmospheric and polarization losses, receive antenna gain, receiver noise figure and bandwidth, and the [signal-to-noise ratio](../references/glossary.md#snr) required by your modulation and coding. Everything up to the receiver collapses into [C/N₀](../references/glossary.md#cn0), which depends on nothing about the waveform, so a change of modulation or data rate is worked forward from there rather than from the top of the budget. The result is a **link margin** in dB.
+A basic budget includes transmit power, transmit antenna gain, [free-space path loss](../references/glossary.md#free-space-path-loss), atmospheric and polarization losses, receive antenna gain, receiver noise figure and bandwidth, and the [signal-to-noise ratio](../references/glossary.md#snr) required by your modulation and coding. Everything up to the receiver collapses into [C/N₀](../references/glossary.md#cn0), which depends on nothing about the waveform, so a change of modulation or data rate is worked forward from there rather than from the top of the budget. The result is a **link margin** in dB.
 
 Budgets are calculated for the worst case – maximum slant range at low elevation – and iterated alongside antenna, power and ADCS design.
 
@@ -106,7 +106,7 @@ A conventional UHF downlink, to show the shape of the arithmetic:
 
 Two things to take from it. First, free-space path loss dominates everything else, and it grows as the square of both range and frequency – moving the same link to 2.25 GHz costs another 14 dB before anything else changes. Second, the comfortable-looking margin evaporates at the horizon: at 2000 km slant range you lose 6 dB of it, plus more to atmospheric loss at low elevation. Recompute at your worst-case geometry, not at zenith.
 
-Note that the above budget is illustrative and computed from the stated assumptions rather than taken from a flown mission. The required Eb/N0 figure is the textbook uncoded value; actual receivers have implementation loss, and coding gain moves it the other way. Use the Jan King spreadsheet for actual numbers.
+Note that the above budget is illustrative and computed from the stated assumptions rather than taken from a flown mission. The required [Eb/N0](../references/glossary.md#ebn0) figure is the textbook uncoded value; actual receivers have implementation loss, and coding gain moves it the other way. Use the Jan King spreadsheet for actual numbers.
 
 <!-- CSR-RESOURCES:START dev-comms-link-budget -->
 - **[Jan King Link Budget Calculators](https://iaru.amsat-uk.org/spreadsheet.htm)** `Link` – The standard amateur satellite link budget spreadsheets, and the best starting point for a first calculation
@@ -114,7 +114,7 @@ Note that the above budget is illustrative and computed from the stated assumpti
 
 ## Doppler, Oscillators and Acquisition
 
-A LEO satellite closes and opens range at up to roughly 7 km/s relative to a ground station, which shifts the carrier by about 2.3 parts in 100,000:
+A [LEO](../references/glossary.md#leo) satellite closes and opens range at up to roughly 7 km/s relative to a ground station, which shifts the carrier by about 2.3 parts in 100,000:
 
 | Band | Approximate Doppler shift across a pass |
 | :---- | :---- |
@@ -127,18 +127,18 @@ The shift is largest at acquisition, sweeps through zero at closest approach, an
 
 - **Your receiver needs capture range to match.** A narrowband receiver that cannot search ±10 kHz will not hear an uplink at the start of a pass, which is when you most need it.
 - **Oscillator stability is comparable to Doppler.** A 10 ppm TCXO at 437 MHz is ±4.4 kHz of frequency uncertainty on its own, and it drifts with temperature across an orbit. The ground station can correct for predicted Doppler; it cannot correct for an unknown offset in your radio.
-- **The ground station corrects, the satellite usually does not.** Standard practice is to pre-compensate the uplink and post-correct the downlink on the ground, from a [TLE](../references/glossary.md#tle) and SGP4 propagation. That works only if your TLE identification is right – see [Ground Segment – Tracking and Pass Prediction](ground-segment.md#tracking-and-pass-prediction).
+- **The ground station corrects, the satellite usually does not.** Standard practice is to pre-compensate the uplink and post-correct the downlink on the ground, from a [TLE](../references/glossary.md#tle) and [SGP4](../references/glossary.md#sgp4) propagation. That works only if your TLE identification is right – see [Ground Segment – Tracking and Pass Prediction](ground-segment.md#tracking-and-pass-prediction).
 
 ## Modulation, Coding and Protocols
 
-**Modulation.** AFSK at 1200 bps is the simplest and the most widely receivable, at the cost of throughput. BPSK and GMSK at 9600 bps are the practical workhorses. Higher-order schemes buy rate at the cost of required signal-to-noise ratio, which your link budget has to pay for. Name the demodulator as well as the modulation: the same nominal scheme costs about 4 dB more through a [non-coherent](../references/glossary.md#coherent-non-coherent-detection) frequency discriminator than through a coherent receiver, and an FSK link is not specified until its [modulation index](../references/glossary.md#modulation-index-h) is – h = 1 is the wideband default, h = 0.5 is minimum shift keying and the basis of GMSK.
+**Modulation.** AFSK at 1200 bps is the simplest and the most widely receivable, at the cost of throughput. BPSK and GMSK at 9600 bps are the practical workhorses. Higher-order schemes buy rate at the cost of required signal-to-noise ratio, which your link budget has to pay for. Name the demodulator as well as the modulation: the same nominal scheme costs about 4 dB more through a [non-coherent](../references/glossary.md#coherent-non-coherent-detection) frequency discriminator than through a coherent receiver, and an [FSK](../references/glossary.md#fsk) link is not specified until its [modulation index](../references/glossary.md#modulation-index-h) is – h = 1 is the wideband default, h = 0.5 is minimum shift keying and the basis of GMSK.
 
 **Coding.** [Forward error correction](../references/glossary.md#fec) buys several dB of effective margin for a modest overhead, and is close to free on modern radios. Convolutional coding with Reed-Solomon, or an LDPC scheme where the hardware supports it, are the common choices. Coding gain is usually cheaper than transmit power, which costs you battery, and cheaper than antenna gain, which costs you pointing.
 
 **Framing.** Two families, and the choice has consequences beyond the wire format:
 
 - **AX.25** is the amateur standard. Every amateur ground station and most SatNOGS decoders already speak it, which turns strangers into a tracking network. It is inefficient and has no built-in error correction, so it is usually wrapped in an FEC layer.
-- **CCSDS** is what the professional world uses – proper space data link protocols, framing and coding, and interoperability with agency ground stations. Heavier to implement, and the right choice for missions with a non-amateur link. The Blue Books are free; see [Standards & Protocols](../references/standards.md#communication-protocols-and-data-formats).
+- **[CCSDS](../references/glossary.md#ccsds)** is what the professional world uses – proper space data link protocols, framing and coding, and interoperability with agency ground stations. Heavier to implement, and the right choice for missions with a non-amateur link. The Blue Books are free; see [Standards & Protocols](../references/standards.md#communication-protocols-and-data-formats).
 
 Onboard, [CSP](../references/glossary.md#csp) (the Cubesat Space Protocol) is the de facto network layer between subsystems, and it can extend over the radio link so that the ground addresses subsystems the same way flight software does. See [Flight Software – Inter-Subsystem Communication Protocols](flight-software.md#inter-subsystem-communication-protocols).
 
@@ -172,7 +172,7 @@ Two design points that recur. A tumbling spacecraft has no fixed antenna orienta
 
 Higher bands change the picture: patch antennas at S-band and reflectarrays at X- and Ka-band offer gain worth having, and immediately impose a pointing requirement on [GNC](gnc.md).
 
-How an antenna's numbers move when its geometry moves is easier to see than to read: the BAC Antenna Visualizer below puts a slider on every geometry parameter of one S-band patch and shows S-parameters, gain, axial ratio and patterns following – a demo of a work in progress, see [Tools – Engineering notebooks](tools.md#engineering-notebooks).
+How an antenna's numbers move when its geometry moves is easier to see than to read: the BAC Antenna Visualizer below puts a slider on every geometry parameter of one S-band patch and shows [S-parameters](../references/glossary.md#s-parameters), gain, axial ratio and patterns following – a demo of a work in progress, see [Tools – Engineering notebooks](tools.md#engineering-notebooks).
 
 ??? note "BAC Antenna Visualizer (demo) – interactive (work in progress, planning estimates only)"
 
@@ -195,13 +195,13 @@ How an antenna's numbers move when its geometry moves is easier to see than to r
 
 ### Power, duty cycle and heat
 
-The transmitter is usually what breaks the power budget. A 1 W RF output at 30–40% PA efficiency draws 3 W or more from the bus, which for a 1U is often more than the orbit-average generation. The resolution is duty cycle: transmit during passes, beacon sparsely between them, and size the battery for the burst rather than the average. For a packet radio the quantity to budget is [time on air](../references/glossary.md#time-on-air) rather than transmitter on-time – preamble, header and CRC are a large fraction of a short packet, and a LoRa beacon at a high spreading factor can hold the channel for seconds. Model it explicitly – see [EPS – Power Requirements and Budgets](eps.md#power-requirements-and-budgets).
+The transmitter is usually what breaks the power budget. A 1 W RF output at 30–40% PA efficiency draws 3 W or more from the bus, which for a 1U is often more than the orbit-average generation. The resolution is duty cycle: transmit during passes, beacon sparsely between them, and size the battery for the burst rather than the average. For a packet radio the quantity to budget is [time on air](../references/glossary.md#time-on-air) rather than transmitter on-time – preamble, header and CRC are a large fraction of a short packet, and a [LoRa](../references/glossary.md#lora) beacon at a high spreading factor can hold the channel for seconds. Model it explicitly – see [EPS – Power Requirements and Budgets](eps.md#power-requirements-and-budgets).
 
 The same inefficiency appears as heat, concentrated in one component. PA dissipation is a recognized CubeSat thermal problem, particularly during long transmit windows; see [Thermal Management](thermal.md).
 
 ### RF silence and inhibits
 
-The CDS requires that no RF signal is generated or transmitted earlier than **45 minutes after deployment**, and launch providers enforce their own, sometimes stricter, version of this. That is a flight software and hardware requirement, not a procedural one: the transmitter must be inhibited by design and the timer must be demonstrable to your provider. See [Inhibits and HDRM – Timers and Delayed Activation](inhibits-hdrm.md#timers-and-delayed-activation) and [Structure – What the CDS actually requires](structure.md#what-the-cds-actually-requires).
+The [CDS](../references/glossary.md#cds) requires that no RF signal is generated or transmitted earlier than **45 minutes after deployment**, and launch providers enforce their own, sometimes stricter, version of this. That is a flight software and hardware requirement, not a procedural one: the transmitter must be inhibited by design and the timer must be demonstrable to your provider. See [Inhibits and HDRM – Timers and Delayed Activation](inhibits-hdrm.md#timers-and-delayed-activation) and [Structure – What the CDS actually requires](structure.md#what-the-cds-actually-requires).
 
 ## Ground Segment
 
