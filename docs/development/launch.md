@@ -87,7 +87,7 @@ flowchart LR
 **If the CubeSat is not ready, it does not fly.** The manifest does not wait.
 
 <!-- CSR-RESOURCES:START dev-launch-procurement -->
-- **[NASA State of the Art – Integration, Launch, Deployment and Orbital Transport](https://www.nasa.gov/smallsat-institute/sst-soa/integration-launch-and-deployment/)** `Link` – Survey of launch vehicles, rideshare pricing, deployer hardware, separation systems and orbital transfer vehicles
+- **[NASA State of the Art – Integration, Launch, Deployment and Orbital Transport](https://www.nasa.gov/smallsat-institute/sst-soa/integration-launch-and-deployment/)** `Link` – Survey of launch vehicles, rideshare pricing, deployer hardware, separation systems and orbital transfer vehicles. Open access
 - **[SpaceX Rideshare Program](https://www.spacex.com/rideshare/)** `Link` – Transporter and Bandwagon rideshare program, with published pricing and a booking interface
 - **[Exolaunch](https://exolaunch.com/)** `Link` – Launch brokerage, deployer hardware (EXOpod, EXOtube) and integration services for CubeSats
 - **[NASA CubeSat Launch Initiative](https://www.nasa.gov/kennedy/launch-services-program/cubesat-launch-initiative)** `Link` – NASA program providing launch opportunities to US educational and non-profit CubeSat developers
