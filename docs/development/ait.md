@@ -78,7 +78,7 @@ Integration is iterative by nature: add one thing, test, and keep each step smal
 - **Incoming inspection first.** Every board – bought or built – gets a visual inspection and a standalone functional test before it joins the system. Finding a dead board on arrival is cheap; finding it after integration is not.
 - **Power-first bring-up.** Bring up the [EPS](eps.md) alone, verify every rail and every switched channel with a scope and a dummy load before connecting anything that can be damaged. Verify current limits actually limit.
 - **Then compute, then one subsystem at a time.** Add the [OBC](obc.md), confirm it boots and communicates, then add subsystems one at a time with a functional test after each. Resist the temptation to connect everything at once – the debugging cost scales badly.
-- **Watch the shared resources.** Power budget, bus loading, and I²C address allocation are the three that bite. Address collisions between COTS boards that each assumed exclusive use of the bus are a recurring CubeSat problem. See [OBC – Interfaces and Buses](obc.md#interfaces-and-buses).
+- **Watch the shared resources.** Power budget, bus loading, and I²C address allocation are the three that bite. Address collisions between [COTS](../references/glossary.md#cots) boards that each assumed exclusive use of the bus are a recurring CubeSat problem. See [OBC – Interfaces and Buses](obc.md#interfaces-and-buses).
 - **Isolate interface issues systematically.** When two subsystems misbehave together but work alone, the fault is in the interface – electrical loading, timing, protocol mismatch, or grounding. Instrument the interface rather than guessing.
 - **Configuration control from the first integration.** Record which hardware revision, which firmware version and which configuration is installed. A test result is only meaningful if you know what you tested.
 
@@ -151,7 +151,7 @@ Environmental test facilities are expensive, and few CubeSat teams own them. The
 
 [HIL](../references/glossary.md#hil) testing connects real flight hardware to a simulated environment, and is the only practical way to exercise the spacecraft across a realistic mission timeline.
 
-- **What gets simulated:** orbit and attitude dynamics, sensor outputs (magnetic field, sun vector, GNSS, star field), actuator responses, illumination and eclipse, ground station visibility.
+- **What gets simulated:** orbit and attitude dynamics, sensor outputs (magnetic field, sun vector, [GNSS](../references/glossary.md#gnss), star field), actuator responses, illumination and eclipse, ground station visibility.
 - **What stays real:** the flight computer, the flight software, and as much of the avionics as practical.
 - **Why it matters:** mode logic, [FDIR](../references/glossary.md#fdir) behavior, [ADCS](gnc.md) control loops and power management are all *sequence-dependent* and only reveal their problems over many orbits. No amount of static functional testing substitutes.
 - **Fault injection** is where HIL earns its keep: simulate a failed sun sensor, a saturated wheel, a dropped bus transaction, a brownout at a specific moment. These are the cases that decide whether the mission survives, and they are the ones that never occur during nominal testing.
@@ -164,7 +164,7 @@ Open-source building blocks exist – orbit propagators, [SATMO](thermal.md#tool
 Covered in depth under [Flight Software – Software Testing and Validation](flight-software.md#software-testing-and-validation). The AIT-specific points:
 
 - **On-target testing** catches what host-based testing cannot: timing, memory limits, compiler behavior, actual driver interaction.
-- **Watchdog and real-time behavior** must be verified on the flight processor under realistic load, not in a simulator.
+- **[Watchdog](../references/glossary.md#watchdog) and real-time behavior** must be verified on the flight processor under realistic load, not in a simulator.
 - **FDIR verification** requires deliberate fault injection at system level, with the real hardware responding.
 - **Test the software you will fly.** The final environmental campaign should run the flight software build, not a test build with extra logging. If you must change it afterwards, re-run the functional tests.
 
@@ -176,7 +176,7 @@ The final rehearsal, and the step most often cut for time.
 - **End-to-end data flow.** Payload data from acquisition, through storage, downlink, decoding, archiving and analysis, using the flight chain. See [Payload – Testing and Verification](payload.md#testing-and-verification).
 - **Simulated passes and RF loopback.** Verify the full RF chain with attenuated live signals, including Doppler if your ground software corrects for it. See [Ground Segment – Testing and Validation](ground-segment.md#testing-and-validation).
 - **Contingency rehearsals.** Practice the procedures you hope not to need: recovery from safe mode, a software update, a failed deployment. Operators should have executed each at least once before launch.
-- **Train the operators.** The people on console during [LEOP](../references/glossary.md#leop) should have run the mission simulation. Commissioning is a bad time to read a procedure for the first time.
+- **Train the operators.** The people on console during [LEOP](../references/glossary.md#leop) should have run the mission simulation. [Commissioning](../references/glossary.md#commissioning) is a bad time to read a procedure for the first time.
 
 ## Documentation and Configuration Control
 
