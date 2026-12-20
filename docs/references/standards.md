@@ -126,7 +126,7 @@ Disposal rules now reach into CubeSat design, and they come in layers: internati
 
 <!-- CSR-RESOURCES:START ref-standards-regulatory -->
 - **[ITU Small Satellites Support](https://www.itu.int/en/ITU-R/space/support/smallsat/Pages/default.aspx)** `Link` – ITU guidance on small satellite spectrum and filing matters
-- **[IARU Amateur Satellite Frequency Coordination](https://www.iaru.org/reference/satellites/)** `Link` – The coordination process for amateur-band satellite frequencies
+- **[IARU Satellite Frequency Coordination](https://www.iaru.org/reference/satellites/)** `Link` – The coordination process, the current request form, and the panel's meeting schedule. Requests are submitted through your national member society
 - **[FCC 5-Year Rule for Deorbiting Satellites](https://www.fcc.gov/document/fcc-adopts-new-5-year-rule-deorbiting-satellites-0)** `Link` – FCC Report and Order requiring LEO satellite disposal within five years of mission completion
 <!-- CSR-RESOURCES:END ref-standards-regulatory -->
 
