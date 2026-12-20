@@ -90,6 +90,8 @@ Solar sails, electrodynamic tethers and drag devices carry no propellant and are
 <!-- CSR-RESOURCES:START dev-propulsion-surveys-and-standards -->
 - **[NASA State of the Art – In-Space Propulsion](https://www.nasa.gov/smallsat-institute/sst-soa/in-space-propulsion/)** `Link` – Chapter 4 of NASA's small spacecraft survey: chemical, electric and propellant-less systems with thrust and Isp ranges, flight examples and maturity assessments. Open access
 - **[CubeSat Design Specification Rev. 14.1](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf)** `PDF` – Section 2.1 carries the propulsion requirements: AFSPCMAN 91-710 Volume 3 compliance and at least three inhibits to activation. Free PDF
+- **[Space Propulsion Technology for Small Spacecraft](https://dspace.mit.edu/handle/1721.1/114401)** `Link` – David Krejci and Paulo C. Lozano, *Proceedings of the IEEE* 106(3), 362–378, 2018. Review of the chemical and electric propulsion options that can be miniaturized for small satellites, written when few had flown. Open access (author's manuscript)
+- **[A review of MEMS micropropulsion technologies for CubeSats and PocketQubes](https://repository.tudelft.nl/record/uuid:e80d13bb-0538-4a46-9e65-ad7f3b330883)** `Link` – Marsil A. C. Silva, Daduí C. Guerrieri, Angelo Cervone et al., *Acta Astronautica* 143, 234–243, 2018. Compares more than 30 MEMS thrusters in seven categories by thrust, specific impulse, power and operational complexity. Open access
 <!-- CSR-RESOURCES:END dev-propulsion-surveys-and-standards -->
 
 ## Choosing
