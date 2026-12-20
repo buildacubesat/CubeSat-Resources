@@ -266,6 +266,7 @@ Built on top of Hamlib, and worth knowing about:
 <!-- CSR-RESOURCES:START dev-ground-segment-turnkey -->
 - **[SatNOGS Client](https://satnogs.org/)** `Link` – Fully open-source ground-station stack combining tracking, SDR, and rotator control
 - **[DragonOS](https://cemaxecuter.com/)** `Link` – Ubuntu-based SDR Linux distribution bundling GNU Radio, drivers, and satellite tools
+- **[TinyGS](https://tinygs.com/)** `Link` – Open network of volunteer ground stations for LoRa satellites, built on inexpensive ESP32 boards with SX126x or SX127x radios. Started in 2019 to receive FossaSat-1 and reports more than 2,000 active stations. Worth designing for if your beacon is LoRa. Open source (GPL-3.0)
 <!-- CSR-RESOURCES:END dev-ground-segment-turnkey -->
 
 ### Typical CubeSat Ground-Station Stack (Linux)
