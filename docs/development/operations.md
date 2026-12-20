@@ -4,6 +4,20 @@ This page covers the part of the mission that starts when the deployer door open
 
 Operations is the phase teams plan least. By the time it starts the spacecraft is finished, the launch has happened and the people who built it are graduating. What remains is a small group, a few minutes of contact a day and a machine nobody can touch. Almost everything that helps at that point – procedures, rehearsals, registrations, a log – has to exist before launch.
 
+```mermaid
+flowchart LR
+  P["Preparation before launch"] --> L["Launch and early orbit"]
+  L --> C["Commissioning"]
+  C --> R["Routine operations"]
+  R --> E["End-of-life operations"]
+  L -.-> A["Anomaly response"]
+  C -.-> A
+  R -.-> A
+  A -.-> R
+```
+
+The phases this page walks through. Anomaly response can interrupt any phase after deployment, and recovery re-enters the sequence at whatever point the spacecraft has fallen back to.
+
 ## Preparing to Operate
 
 ### Start from the operations concept
