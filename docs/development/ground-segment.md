@@ -156,6 +156,8 @@ Uplink is the dangerous direction. Everything on this side can be redone; a bad 
 
 ## Automation and Operations
 
+This section covers the station side. Procedures, commissioning, anomaly response and conjunction warnings are on [Mission Operations](operations.md).
+
 - **Automate the pass.** A scheduler that computes upcoming passes, positions the rotator, tunes with Doppler correction, records, decodes and ingests into the database – with no human present – is what makes a multi-year mission sustainable.
 - **Alert on exceptions rather than reporting on everything.** A rule engine that notifies someone when battery voltage drops below a threshold, when the reset count jumps, or when a pass produces no frames is far more effective than a daily report nobody reads.
 - **Trend analysis** across weeks and months is where slow degradation shows up – capacity fade, coating degradation, rising error rates. See [EPS – Using power telemetry](eps.md#using-power-telemetry).
