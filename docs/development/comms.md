@@ -43,9 +43,9 @@ These require a spectrum authorization from your national regulator, which files
 - **Ka-band, 26–40 GHz** – rare on CubeSats because of the pointing precision and power required, but demonstrated: NASA's ISARA reflectarray mission exceeded 100 Mbps.[^nasa-soa-comms]
 
 <!-- CSR-RESOURCES:START dev-comms-bands-and-coordination -->
-- **[Amateur and Amateur-Satellite Service Spectrum (IARU)](https://www.iaru.org/wp-content/uploads/2020/01/Amateur-Services-Spectrum-2020_.pdf)** `PDF` – The allocations and the ITU footnotes that govern them, including 5.282 and the 1260–1270 MHz Earth-to-space restriction
+- **[Amateur and Amateur-Satellite Service Spectrum (IARU)](https://www.iaru.org/wp-content/uploads/2020/01/Amateur-Services-Spectrum-2020_.pdf)** `PDF` – The allocations and the ITU footnotes that govern them, including 5.282 and the 1260–1270 MHz Earth-to-space restriction. Free PDF
 - **[IARU Satellite Frequency Coordination](https://www.iaru.org/reference/satellites/)** `Link` – The coordination process, the current request form, and the panel's meeting schedule. Requests are submitted through your national member society
-- **[NASA State of the Art – Communications](https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/)** `Link` – Annually revised survey of small spacecraft RF and optical communications, including COTS transceiver classes and demonstrated data rates
+- **[NASA State of the Art – Communications](https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/)** `Link` – Annually revised survey of small spacecraft RF and optical communications, including COTS transceiver classes and demonstrated data rates. Open access
 <!-- CSR-RESOURCES:END dev-comms-bands-and-coordination -->
 
 ## Expected Data Rates
@@ -239,7 +239,7 @@ The engineering costs are substantial: extremely tight pointing and stability re
 Still uncommon on CubeSats, but an active area of demonstration, and increasingly relevant as ADCS performance, onboard processing and ground infrastructure improve.
 
 <!-- CSR-RESOURCES:START dev-comms-optical -->
-- **[NASA State of the Art – Communications](https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/)** `Link` – Includes a dedicated treatment of free-space optical communications for small spacecraft, with maturity assessments
+- **[NASA State of the Art – Communications](https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/)** `Link` – Includes a dedicated treatment of free-space optical communications for small spacecraft, with maturity assessments. Open access
 - **[Lasercom terminal open-source model and simulation software](https://www.reddit.com/r/lasercom/comments/1godxou/lasercom_terminal_open_source_modelsimulation_sw/)** `Link` – Community thread collecting open-source starting points for laser communication terminal development
 <!-- CSR-RESOURCES:END dev-comms-optical -->
 
