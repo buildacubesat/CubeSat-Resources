@@ -25,7 +25,7 @@ Some useful principles:
 
 ## The Radiation Environment (and why it shapes everything)
 
-Before comparing processors, it is worth being precise about what space actually does to electronics, because the mitigations dominate OBC architecture.
+Before comparing processors, it is worth being precise about what space actually does to electronics, because the mitigations dominate OBC architecture. Where the particles come from, and how to estimate the dose for a given orbit, is on [Space Environment – Radiation](space-environment.md#radiation).
 
 - **[Total ionizing dose](../references/glossary.md#tid) (TID)** is cumulative damage causing gradual parameter drift and eventual failure. NASA defines it as "the ionizing radiation absorbed by the device material over time, causing parametric or functional degradation of the device".[^nasa-soa-avionics] A typical [LEO](../references/glossary.md#leo) CubeSat mission behind normal aluminum shielding accumulates on the order of a few krad(Si) – modest, which is precisely why [COTS](../references/glossary.md#cots) parts are viable. The PyCubed team, for example, established a **10 krad(Si)** threshold for KickSat-2 at 300 km and tested their parts past 35 krad.[^pycubed]
 - **[Single-event upsets](../references/glossary.md#seu) (SEU)** are bit flips in memory or registers from a single particle strike – "nondestructive SEEs that can affect the logic state of a memory cell".[^nasa-soa-avionics] Not damaging, but silently corrupting.
