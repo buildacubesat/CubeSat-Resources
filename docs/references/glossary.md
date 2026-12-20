@@ -98,6 +98,9 @@ Everything on a spacecraft that is not the [payload](../development/payload.md) 
 ### CCSDS
 **Consultative Committee for Space Data Systems.** The international body that publishes the standards governing how spacecraft and ground systems exchange data – packet structures, space data link protocols, file delivery, time codes and more. Its "Blue Book" recommended standards are freely available at [ccsds.org](https://ccsds.org/publications/bluebooks/). Adopting CCSDS formats costs a little overhead and buys interoperability with existing ground software and third-party ground stations.
 
+### CDM
+**Conjunction Data Message.** The standard CCSDS message that reports a predicted [conjunction](#conjunction): the two objects, the time of closest approach, the miss distance and, where the orbit data allow, the probability of collision. Sent to registered operators by space surveillance services. See [Mission Operations – Conjunction Warnings](../development/operations.md#conjunction-warnings).
+
 ### CDR
 **Critical Design Review.** A formal milestone in the spacecraft development lifecycle, typically held after PDR, at which the design is considered mature enough to begin fabrication. At CDR the design should be fully defined, analysis complete, and risk understood. Margins are expected to have tightened from PDR levels (e.g. 20% mass margin at CDR vs. 30% at PDR).
 
@@ -120,10 +123,13 @@ Whether a demodulator recovers and tracks the carrier's phase or works from its 
 The spontaneous bonding of two clean metal surfaces pressed together in vacuum. On Earth a thin oxide and adsorbed gas layer keeps metal surfaces apart; in vacuum that layer is absent and the surfaces can fuse. This is why the [CDS](#cds) requires aluminum CubeSat surfaces in contact with the dispenser rails to be hard anodized – a cold-welded CubeSat cannot leave its [deployer](#deployer). See [Structure](../development/structure.md#materials-and-manufacturing).
 
 ### Commissioning
-The phase immediately after [LEOP](#leop) in which each subsystem is switched on, checked out and calibrated in turn before the mission enters routine operations. Deliberately incremental: sensors verified before actuators are enabled, each actuator's polarity confirmed individually, payload characterized against its ground calibration. Rushing commissioning is how teams turn a recoverable anomaly into a lost mission.
+The phase immediately after [LEOP](#leop) in which each subsystem is switched on, checked out and calibrated in turn before the mission enters routine operations. Deliberately incremental: sensors verified before actuators are enabled, each actuator's polarity confirmed individually, payload characterized against its ground calibration. Rushing commissioning is how teams turn a recoverable anomaly into a lost mission. See [Mission Operations – Commissioning](../development/operations.md#commissioning).
 
 ### Conformal coating
 A thin polymer film applied over a populated board to protect it from moisture, contamination and handling damage, and to make it harder for a [tin whisker](#tin-whisker) to bridge two conductors. Acrylics and urethanes are the common choices; silicones tolerate wider temperature swings. Three cautions for spaceflight. It has to be a low-[outgassing](#outgassing) formulation or it becomes a contamination source in its own right. It has to go onto a clean board, because a coating applied over flux residue seals that residue in for the life of the mission. And it makes [rework](#rework) considerably harder, so mask connectors, test points and anything else you may need to reach. See [Tools – Solder paste and flux](../development/tools.md#solder-paste-and-flux).
+
+### Conjunction
+A predicted close approach between two objects in orbit. Conjunctions are screened for by space surveillance services, which warn the operators when the miss distance or the probability of collision crosses a threshold. A CubeSat without propulsion cannot avoid one, but its operator is still expected to be reachable, because the other object may be able to maneuver. See [Mission Operations – Conjunction Warnings](../development/operations.md#conjunction-warnings).
 
 ### CONOPS
 **Concept of Operations.** A document or narrative describing how a mission is intended to work end-to-end, across all phases from launch to end-of-life. Covers nominal and off-nominal scenarios, how the ground segment interacts with the spacecraft, and what the operators will do and when.
@@ -426,7 +432,7 @@ A recursive estimator that combines a dynamic model with noisy measurements to p
 **Low Earth Orbit.** Roughly defined as orbits with altitudes between ~200 km and ~2000 km. The vast majority of CubeSats fly in LEO. Orbital periods are typically 90–120 minutes, eclipse fractions up to 37–40% at low beta angles, and radiation environments are relatively benign compared to higher orbits (though the South Atlantic Anomaly can be significant for some missions).
 
 ### LEOP
-**Launch and Early Orbit Phase.** The period immediately after deployment, covering first acquisition of signal, detumbling, initial health assessment and establishing routine contact. The highest-workload and highest-risk phase of a CubeSat mission, and the one where automation is least useful and rehearsal most valuable. Complicated for rideshare CubeSats by the fact that the spacecraft may not yet be individually identified in the catalog.
+**Launch and Early Orbit Phase.** The period immediately after deployment, covering first acquisition of signal, detumbling, initial health assessment and establishing routine contact. The highest-workload and highest-risk phase of a CubeSat mission, and the one where automation is least useful and rehearsal most valuable. Complicated for rideshare CubeSats by the fact that the spacecraft may not yet be individually identified in the catalog. See [Mission Operations – Launch and Early Orbit](../development/operations.md#launch-and-early-orbit).
 
 ### Link budget
 An accounting of all gains and losses along a communications path, from transmitter to receiver. The result is a **link margin** – how many dB of headroom exist above the minimum required SNR. Positive link margin means the link should close; the required margin depends on how much uncertainty is in the system. See [Comms – Link Budget](../development/comms.md#link-budget).
