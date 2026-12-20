@@ -162,7 +162,13 @@ Steady-state solutions tell you where temperatures settle; transient solutions s
 
 SATMO is worth knowing about specifically because it fills a gap: it is open source, needs only base MATLAB with no additional toolboxes, and its authors report agreement with Thermal Desktop to **within 1.17 °C** for a 1U CubeSat, validated at Venus, Earth and Mars.[^satmo] For a student team without access to commercial thermal software, that is a defensible analysis path rather than a rough estimate.
 
-The commercial standards – ESATAN-TMS, Thermal Desktop (with SINDA/FLUINT), and Systema/Thermica – are what most reviewers expect to see, and several offer academic licensing. Many teams also build their own nodal solver in Python or MATLAB, which is a legitimate approach provided it is validated against a known case.
+The commercial standards – [ESATAN-TMS](https://www.esatan-tms.com/products/product.php) from ITP Aero, [Thermal Desktop](https://www.crtech.com/products/thermal-desktop) with SINDA/FLUINT from C&R Technologies, and Airbus's [Systema/Thermica](https://www.airbus.com/en/products-services/space/space-customer-support/systema/thermica-suite) – are what most reviewers expect to see. Their terms for students differ:[^thermal-licences]
+
+- **Thermal Desktop** has the only published free route: student-led CubeSat and nanosat teams can apply for free licenses through the Ansys Student Team partnership. Use is limited to learning, training and non-proprietary research.
+- **ESATAN-TMS** offers a 30-day trial and quotes on request, and publishes no academic terms.
+- **Systema/Thermica** has an educational license type in its license agreement, with scope, fees and duration set by the order. No free student edition is published.
+
+Many teams also build their own nodal solver in Python or MATLAB, which is a legitimate approach provided it is validated against a known case.
 
 ### Using models to inform design
 
@@ -244,6 +250,8 @@ The point of correlation is to adjust uncertain model parameters – contact con
 [^tfaws-environments]: Steven L. Rickman, NASA Engineering and Safety Center, [*Introduction to On-Orbit Thermal Environments*](https://tfaws.nasa.gov/wp-content/uploads/On-Orbit_Thermal_Environments_TFAWS_2014.pdf), Thermal and Fluids Analysis Workshop, 2014. Free PDF. Useful for showing how much measured albedo and outgoing longwave radiation vary with location and averaging period, and how that variation is condensed into hot and cold design cases.
 
 [^satmo]: Alexander Chipps, Daniel Forgette and Kerri Cahoy, ["SATMO: a Multi-Planet Thermal Analysis Tool for CubeSat Missions"](https://arxiv.org/abs/2512.07896), AIAA SciTech Forum 2026, DOI 10.2514/6.2026-2269. The AIAA version is paywalled; the arXiv preprint (submitted 4 December 2025) is open access and is what is linked here. Describes an open-source MATLAB thermal model representing the spacecraft as a six-sided box with one face-centered node per surface, validated against Thermal Desktop to within 1.17 °C for a 1U at Venus, Earth and Mars. The tool itself carries analysis options for all major planets plus the Moon and Pluto; those three are the validated set. Code at [github.com/alexchipps/SATMO](https://github.com/alexchipps/SATMO), MIT license.
+
+[^thermal-licences]: C&R Technologies, [*Software for Students and Educational Institutions*](https://www.crtech.com/software-students-and-educational-institutions): free licenses for student-led projects such as university nanosat or CubeSat programs through the Ansys Student Team partnership, teaching versions for educators and discounted licenses for non-proprietary research, all excluding commercial or for-profit use. ITP Aero, [*Try our software*](https://www.esatan-tms.com/find/try.php): ESATAN-TMS trials valid for 30 days. Airbus, [*Systema End User License Agreement*, version 11](https://www.airbus.com/sites/g/files/jlcbta136/files/2024-10/SYSTEMA-EULA-V11.pdf), Articles 1, 2, 5 and 6: licenses for commercial or educational purpose as identified in the purchase order, which also sets fees and duration. Free. Read December 2026; academic terms change, so confirm with the vendor.
 
 [^satsearch-batteries]: satsearch, ["Satellite batteries - for CubeSats, nanosats, and other form factors"](https://blog.satsearch.co/2021-06-23-satellite-batteries-for-cubesats-nanosats-and-other-form-factors) (June 2021). Open access. Vendor-by-vendor comparison of commercially available CubeSat battery packs with capacities, voltages, masses and operating temperature ranges. Useful for calibrating what is actually purchasable, but now several years old – confirm capacities, masses and temperature limits against the current datasheet before designing against them.
 
