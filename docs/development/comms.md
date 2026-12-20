@@ -220,6 +220,8 @@ LEO relay constellations such as **Iridium** are used by some CubeSats for house
 - Simple antennas and relaxed pointing requirements
 - Commercial service contracts, with per-message or per-byte costs
 
+NASA's survey lists what a relay adds beyond coverage: telemetry and commanding outside ground station passes, faster identification after a rideshare deployment, health data before the first ground acquisition, and event notifications that need no scheduling. It also gives the ceiling and the constraint. Relay hardware of this class permits "data rates of 9.6 kbps or less", and because the modem and its service have to be integrated into the spacecraft, the decision to use a relay "must be made prior to launch".[^nasa-soa-ground] Iridium is the provider the survey rates as fully mature: user links in L-band at 1616–1626.5 MHz, messages through its Short Burst Data service, and a data plan tied to each transceiver, much as for a mobile phone.[^nasa-soa-ground]
+
 Not suitable for payload data, but attractive as a secondary or backup channel, or for missions that value availability over throughput. One caveat worth resolving early: these modules and their airtime plans are sold for terrestrial use, and orbital use is a separate question of both the provider's service terms and your own licensing. Confirm it in writing before designing around it.
 
 ### Direct-to-device and broadband constellations
@@ -236,6 +238,8 @@ That last point is often overstated. Optical links avoid ITU frequency coordinat
 
 The engineering costs are substantial: extremely tight pointing and stability requirements that feed straight back into [GNC](gnc.md), sensitivity to cloud cover and atmospheric conditions, complex acquisition and tracking, and very few compatible ground stations. NASA's state-of-the-art survey treats free-space optical as a compelling alternative for high-rate links while noting it remains at low maturity for small spacecraft.[^nasa-soa-comms]
 
+The clearest demonstration so far is NASA's TBIRD payload on the PTD-3 CubeSat, launched in May 2022. In June 2023 it sent 4.8 terabytes of error-free data in a single five-minute pass at 200 Gbps to an optical ground station at Table Mountain, California. The beam was pointed by the spacecraft body alone, with no moving mechanisms and no propulsion.[^tbird] That is the lesson for a CubeSat: a laser terminal is only as good as the attitude control under it.
+
 Still uncommon on CubeSats, but an active area of demonstration, and increasingly relevant as ADCS performance, onboard processing and ground infrastructure improve.
 
 <!-- CSR-RESOURCES:START dev-comms-optical -->
@@ -250,6 +254,10 @@ Still uncommon on CubeSats, but an active area of demonstration, and increasingl
 [^iaru-spectrum]: International Amateur Radio Union, [*Amateur and Amateur-Satellite Service Spectrum*](https://www.iaru.org/wp-content/uploads/2020/01/Amateur-Services-Spectrum-2020_.pdf) (revised January 2020). Free PDF. Source for the amateur-satellite allocations and the ITU Radio Regulations footnotes governing them, including No. 5.282 and its restriction of amateur-satellite operation in 1260–1270 MHz to the Earth-to-space direction. Practical satellite segments in the 2 m band – 145.800–146.000 MHz and 144.000–144.025 MHz – follow the IARU band plan rather than the ITU allocation, which covers the whole of 144–146 MHz.
 
 [^nasa-soa-comms]: NASA Small Spacecraft Systems Virtual Institute, [*State-of-the-Art of Small Spacecraft Technology*, Chapter 9: Communications](https://www.nasa.gov/smallsat-institute/sst-soa/soa-communications/) (revision dated May 2026). Source for the ISARA Ka-band demonstration exceeding 100 Mbps, the MarCO X-band relay, COTS transceiver classes, and the maturity assessment of free-space optical communications for small spacecraft.
+
+[^nasa-soa-ground]: NASA Small Spacecraft Systems Virtual Institute, [*State of the Art in Small Spacecraft Technology*, Chapter 11: Ground Data Systems and Mission Operations](https://www.nasa.gov/smallsat-institute/sst-soa/ground-data-systems-and-mission-operations/) (revision dated May 2026). Open access. Source for the benefits of space relays (section 11.4.3), LEO relay hardware permitting "data rates of 9.6 kbps or less" (section 11.2.1), the decision to use a relay having to be made before launch, and the Iridium entry at TRL 9 with L-band user links at 1616–1626.5 MHz, the Short Burst Data service and per-transceiver data plans (section 11.4.4).
+
+[^tbird]: NASA, ["NASA's Record-Breaking Laser Demo Completes Mission"](https://www.nasa.gov/directorates/somd/space-communications-navigation-program/nasas-record-breaking-laser-demo-completes-mission), 25 September 2024. Open access. TBIRD (TeraByte InfraRed Delivery) flew on the Pathfinder Technology Demonstrator 3 spacecraft, launched in May 2022. In June 2023 it transmitted 4.8 terabytes of error-free data in five minutes at 200 gigabits per second in a single pass to an optical ground station at Table Mountain, California, using the spacecraft's body pointing "without any moving mechanisms or propulsion systems". Planned for six months, the mission ran for over two years until the orbit decayed.
 
 [^endurosat-sband]: EnduroSat, [*S-Band Transceiver*](https://www.endurosat.com/products/s-band-transceiver/) product documentation. Cited as a representative COTS CubeSat S-band unit: 2025–2110 MHz receive, 2200–2290 MHz transmit, configurable 5–125 kbps, 24–33 dBm output. Named as an example rather than a recommendation.
 
