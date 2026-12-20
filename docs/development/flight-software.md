@@ -142,11 +142,11 @@ Whatever you choose, **fault isolation is the property that matters**: one subsy
 - **[LibCSP documentation](https://libcsp.github.io/libcsp/)** `Link` – Documentation for the Cubesat Space Protocol reference implementation
 - **[libcsp on GitHub](https://github.com/libcsp/libcsp)** `Link` – MIT-licensed CSP source, running on FreeRTOS, Zephyr and Linux
 - **[SpaceCAN (LibreCube)](https://librecube.gitlab.io/standards/spacecan/)** `Link` – Simplified redundant CAN bus standard for small spacecraft, derived from ECSS-E-ST-50-15C
-- **[ECSS-E-ST-70-41C](https://ecss.nl/standard/ecss-e-st-70-41c-space-engineering-telemetry-and-telecommand-packet-utilization-15-april-2016/)** `Link` – The ECSS Packet Utilization Standard for telemetry and telecommand
+- **[ECSS-E-ST-70-41C](https://ecss.nl/standard/ecss-e-st-70-41c-space-engineering-telemetry-and-telecommand-packet-utilization-15-april-2016/)** `Link` – The ECSS Packet Utilization Standard for telemetry and telecommand. Free, registration required
 - **[AcubeSAT ECSS PUS implementation](https://gitlab.com/acubesat/obc/ecss-services)** `Link` – MIT-licensed C++ implementation of the PUS standard from the AcubeSAT team
 - **[CCSDS Blue Books](https://ccsds.org/publications/bluebooks/)** `Link` – Freely available recommended standards for space data systems
-- **[TM Space Data Link Protocol (CCSDS 132.0-B)](https://ccsds.org/Pubs/132x0b3.pdf)** `PDF` – Telemetry space data link protocol
-- **[TC Space Data Link Protocol (CCSDS 232.0-B)](https://ccsds.org/Pubs/232x0b4e1c1.pdf)** `PDF` – Telecommand space data link protocol
+- **[TM Space Data Link Protocol (CCSDS 132.0-B)](https://ccsds.org/Pubs/132x0b3.pdf)** `PDF` – Telemetry space data link protocol. Free PDF
+- **[TC Space Data Link Protocol (CCSDS 232.0-B)](https://ccsds.org/Pubs/232x0b4e1c1.pdf)** `PDF` – Telecommand space data link protocol. Free PDF
 <!-- CSR-RESOURCES:END dev-flight-software-protocols-and-standards -->
 
 See also: [Communications](comms.md).
