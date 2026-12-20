@@ -25,9 +25,9 @@ This page covers all three functions, with the weight on ADCS: reference frames 
 ## Overview
 
 <!-- CSR-RESOURCES:START dev-gnc-overview -->
-- **[NASA Small Spacecraft GNC](https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/)** `Link` – NASA's regularly updated state-of-the-art survey of small spacecraft GNC hardware, with performance and mass figures by component class
-- **[NASA State of the Art Small Spacecraft Technology (2021 GNC chapter)](https://www.nasa.gov/wp-content/uploads/2021/10/5.soa_gnc_2021.pdf)** `PDF` – Archived PDF edition of the GNC chapter
-- **[KiboCUBE Academy: Introduction to CubeSat Attitude Control System](https://www.unoosa.org/documents/pdf/psa/access2space4all/KiboCUBE/AcademySeason2/On-demand_Pre-recorded_Lectures/KiboCUBE_Academy_2021_OPL14.pdf)** `PDF` – UNOOSA lecture notes introducing CubeSat attitude control
+- **[NASA Small Spacecraft GNC](https://www.nasa.gov/smallsat-institute/sst-soa/guidance-navigation-and-control/)** `Link` – NASA's regularly updated state-of-the-art survey of small spacecraft GNC hardware, with performance and mass figures by component class. Open access
+- **[NASA State of the Art Small Spacecraft Technology (2021 GNC chapter)](https://www.nasa.gov/wp-content/uploads/2021/10/5.soa_gnc_2021.pdf)** `PDF` – Archived PDF edition of the GNC chapter. Free PDF
+- **[KiboCUBE Academy: Introduction to CubeSat Attitude Control System](https://www.unoosa.org/documents/pdf/psa/access2space4all/KiboCUBE/AcademySeason2/On-demand_Pre-recorded_Lectures/KiboCUBE_Academy_2021_OPL14.pdf)** `PDF` – UNOOSA lecture notes introducing CubeSat attitude control. Free PDF
 - **[KiboCUBE Academy Lecture 14 (Video)](https://www.youtube.com/watch?v=c--Yiz_7_MM&list=PLaOqa4cng0GGoAGKiMbo4noT8vaKUY43h&index=14)** `Link` – Video version of the KiboCUBE ADCS lecture
 - **[CubeSat Mission and Bus Design – ADCS Chapter](https://pressbooks-dev.oer.hawaii.edu/epet302/part/8-attitude-determination-control-navigation/)** `Link` – Open-access textbook chapter on attitude determination, control and navigation
 <!-- CSR-RESOURCES:END dev-gnc-overview -->
@@ -364,8 +364,8 @@ The torques your control system spends its life fighting:
 In the **300–650 km** band typical of CubeSats, aerodynamic and gravity gradient torques are comparable in magnitude.[^rawashdeh] The practical implications: size actuators against the *sum* of disturbances over an orbit, not a single worst case; keep the center of mass central and the residual dipole small, because both are far cheaper to fix in design than to fight continuously; and remember that disturbances are what saturate your reaction wheels.
 
 <!-- CSR-RESOURCES:START dev-gnc-attitude-analysis -->
-- **[Attitude Analysis of Small Satellites Using Model-Based Simulation](https://www.hindawi.com/journals/ijae/2019/3020581/)** `Link` – Open-access paper (Samir A. Rawashdeh, 2019) describing the SNAP simulation tool and modeling of gravity gradient, aerodynamic, magnetic and hysteresis torques
-- **[Design and Numerical Validation of an Algorithm for the Detumbling and Angular Rate Determination of a CubeSat Using Only Three-Axis Magnetometer Data](https://onlinelibrary.wiley.com/doi/10.1155/2018/9768475)** `Link` – Open-access paper (Stefano Carletta, Paolo Teofilatto and M. Salim Farissi, 2018) on magnetometer-only detumbling with reported performance figures
+- **[Attitude Analysis of Small Satellites Using Model-Based Simulation](https://www.hindawi.com/journals/ijae/2019/3020581/)** `Link` – Open-access paper (Samir A. Rawashdeh, 2019) describing the SNAP simulation tool and modeling of gravity gradient, aerodynamic, magnetic and hysteresis torques. Open access
+- **[Design and Numerical Validation of an Algorithm for the Detumbling and Angular Rate Determination of a CubeSat Using Only Three-Axis Magnetometer Data](https://onlinelibrary.wiley.com/doi/10.1155/2018/9768475)** `Link` – Open-access paper (Stefano Carletta, Paolo Teofilatto and M. Salim Farissi, 2018) on magnetometer-only detumbling with reported performance figures. Open access
 <!-- CSR-RESOURCES:END dev-gnc-attitude-analysis -->
 
 ## Modes of Operation
