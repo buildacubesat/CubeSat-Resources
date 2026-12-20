@@ -779,6 +779,9 @@ The standard size increment in the CubeSat form factor system. 1U is defined as 
 ### UHF / VHF
 **Ultra-High Frequency / Very High Frequency.** Radio frequency bands commonly used in CubeSat communications. VHF covers 30–300 MHz (uplinks often around 145–146 MHz); UHF covers 300 MHz–3 GHz (downlinks often around 437 MHz). Both bands are popular with amateur missions due to favorable propagation, lower required transmit power, and the availability of the [SatNOGS](#satnogs) network.
 
+### UN 38.3
+Sub-section 38.3 of the United Nations *Manual of Tests and Criteria*: the design tests a lithium cell or battery has to pass before it may be transported – altitude simulation, thermal, vibration, shock, external short circuit, impact or crush, overcharge and forced discharge. It governs whether a battery pack can be shipped, not whether it may fly; launch providers apply their own battery requirements on top. See [Standards – Batteries and range safety](standards.md#batteries-and-range-safety) and [EPS – Safety and launch requirements](../development/eps.md#safety-and-launch-requirements).
+
 ### Under-voltage lockout (UVLO)
 A protection that disconnects the load when a cell falls below a set voltage, preventing the deep discharge that can leave a lithium cell unsafe to recharge. Implemented per cell, in hardware, with hysteresis – and with automatic recovery, because a spacecraft that locks out and then waits for a ground command cannot be commanded. It is also the protection that [passivation](#passivation) has to override deliberately at end of mission. See [EPS – Protections](../development/eps.md#protections).
 
