@@ -31,9 +31,9 @@ The inhibit architecture divides the mission's early life into distinct states:
 Inhibit design is reviewed by your launch provider as part of the safety data package, and the evidence you supply – diagrams, test results, photographs – is what gets accepted or rejected. It also intersects with your frequency license, since regulators care about when you start transmitting. See [Qualification and Launch](launch.md#regulatory-requirements).
 
 <!-- CSR-RESOURCES:START dev-inhibits-hdrm-requirements -->
-- **[CubeSat Design Specification Rev. 14.1](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf)** `PDF` – The document behind almost every requirement on this page. Sections 2.3 and 2.4 cover inhibits, deployment switches, RBF pins and the quiet periods
-- **[NASA CubeSat 101](https://www.nasa.gov/wp-content/uploads/2017/03/nasa_csli_cubesat_101_508.pdf)** `PDF` – First-time developer guide from the CubeSat Launch Initiative, with a plain-language treatment of electrical inhibits and burn wire constraint mechanisms
-- **[NanoRacks CubeSat Deployer (NRCSD) Interface Definition Document](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Nanoracks-CubeSat-Deployer-NRCSD-IDD.pdf)** `PDF` – An openly published deployer interface document, useful as a worked example of how a provider layers its own inhibit and timer requirements on top of the CDS
+- **[CubeSat Design Specification Rev. 14.1](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/62193b7fc9e72e0053f00910/1645820809779/CDS+REV14_1+2022-02-09.pdf)** `PDF` – The document behind almost every requirement on this page. Sections 2.3 and 2.4 cover inhibits, deployment switches, RBF pins and the quiet periods. Free PDF
+- **[NASA CubeSat 101](https://www.nasa.gov/wp-content/uploads/2017/03/nasa_csli_cubesat_101_508.pdf)** `PDF` – First-time developer guide from the CubeSat Launch Initiative, with a plain-language treatment of electrical inhibits and burn wire constraint mechanisms. Free PDF
+- **[NanoRacks CubeSat Deployer (NRCSD) Interface Definition Document](https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Nanoracks-CubeSat-Deployer-NRCSD-IDD.pdf)** `PDF` – An openly published deployer interface document, useful as a worked example of how a provider layers its own inhibit and timer requirements on top of the CDS. Free PDF
 <!-- CSR-RESOURCES:END dev-inhibits-hdrm-requirements -->
 
 ## Inhibit Types and Architectures
@@ -204,7 +204,7 @@ Off-the-shelf burn-wire modules exist – [CubeSource's BurnWing](https://www.cu
 <!-- CSR-RESOURCES:START dev-inhibits-hdrm-release-mechanisms -->
 - **[DCUBED release actuators](https://www.dcubed.space/)** `Link` – Shape-memory nano release nuts and pin pullers for CubeSat deployables, advertised as resettable
 - **[CubeSource BurnWing](https://www.cubesource.space/product-page/burnwing-flight)** `Link` – Compact burn-wire release module with redundant burn resistors rated for 50+ cycles each, 5 V or 12 V input, ESD, reverse-polarity and over-temperature protection, usable standalone or integrated into a deployable; delivered with an engineering model for testing. Commercial
-- **[NASA State of the Art – Structures, Materials and Mechanisms](https://www.nasa.gov/smallsat-institute/sst-soa/structures-materials-and-mechanisms/)** `Link` – Survey chapter covering release mechanisms and actuators, with mass and power figures and a failure-rate discussion
+- **[NASA State of the Art – Structures, Materials and Mechanisms](https://www.nasa.gov/smallsat-institute/sst-soa/structures-materials-and-mechanisms/)** `Link` – Survey chapter covering release mechanisms and actuators, with mass and power figures and a failure-rate discussion. Open access
 <!-- CSR-RESOURCES:END dev-inhibits-hdrm-release-mechanisms -->
 
 ### Other mechanisms
