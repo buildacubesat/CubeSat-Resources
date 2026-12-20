@@ -165,6 +165,28 @@ Most CubeSats have four to eight modes. A representative set:
 - **Payload** – payload active, with whatever pointing and power that requires.
 - **Comms / downlink** – transmitter active, possibly with a slew to point an antenna.
 
+One way to connect these modes:
+
+```mermaid
+stateDiagram-v2
+  [*] --> Boot
+  Boot --> Detumble
+  Detumble --> Safe: rates low
+  Safe --> Nominal: ground command
+  Nominal --> Payload: scheduled
+  Payload --> Nominal: done or timeout
+  Nominal --> Comms: pass
+  Comms --> Nominal: done or timeout
+  Nominal --> Degraded: resource short
+  Degraded --> Nominal: resource recovered
+  Nominal --> Safe: fault
+  Payload --> Safe: fault
+  Comms --> Safe: fault
+  Degraded --> Safe: fault
+```
+
+The arrangement is an example, not a standard. What every version shares is that safe mode is reachable from every other mode, and that leaving it takes a decision from the ground.
+
 ### Implementing modes
 
 - **Make the state machine explicit.** A single, readable table of states, permitted transitions and their guard conditions, in one place. Mode logic that emerges from flags scattered across the codebase is the most common source of unreproducible in-flight behavior.
