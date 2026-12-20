@@ -63,7 +63,7 @@ Three further parameters decide whether an imager works in practice, and all thr
 
 - **[Swath](../references/glossary.md#swath)** – the width of ground covered in one pass, the sensor's across-track dimension scaled by altitude over focal length. It trades directly against GSD for a given sensor: the same focal length that buys fine detail narrows the strip. The representative instrument above, on a 4000-pixel across-track sensor, covers about **110 km**.[^gsd]
 - **[Image smear](../references/glossary.md#image-smear)** – the ground passes beneath the spacecraft at roughly 7 km/s, or about 7 m per millisecond of exposure. Holding smear under one GSD therefore caps the exposure at about **4 ms** for the instrument above, before the spacecraft's own attitude rate is counted at all.[^gsd] Slow optics force a longer exposure, which is why the [f-number](../references/glossary.md#f-number) is a mission parameter rather than a lens-shopping detail, and why wheel jitter and residual body rate land on the payload's requirements.
-- **[Rolling shutter](../references/glossary.md#rolling-shutter-global-shutter)** – most COTS sensors read out row by row, capturing the bottom of the frame milliseconds after the top and skewing the geometry by the ground distance covered during readout. Workable with a fast readout and a ground-side correction; a global shutter is worth its cost where the imagery must be metrically accurate.
+- **[Rolling shutter](../references/glossary.md#rolling-shutter-global-shutter)** – most [COTS](../references/glossary.md#cots) sensors read out row by row, capturing the bottom of the frame milliseconds after the top and skewing the geometry by the ground distance covered during readout. Workable with a fast readout and a ground-side correction; a global shutter is worth its cost where the imagery must be metrically accurate.
 
 The instrument classes:
 
@@ -80,7 +80,7 @@ Imaging payloads drive pointing requirements ([GNC](gnc.md#guidance)), stability
 
 ### Scientific instruments
 
-Particle detectors, magnetometers, spectrometers, radiation monitors, dosimeters, GNSS radio occultation receivers.
+Particle detectors, magnetometers, spectrometers, radiation monitors, dosimeters, [GNSS](../references/glossary.md#gnss) radio occultation receivers.
 
 A good worked example is EIRSAT-1's **GMOD** gamma-ray detector: a compact 25 × 25 × 40 mm cerium bromide scintillator coupled to a 4×4 tiled array of silicon photomultipliers with custom front-end electronics, achieving an energy resolution of **5.4% at 662 keV** in ground testing with radioactive sources.[^eirsat-gmod] The design was explicitly made so that "the electronic and mechanical interfaces are compatible with many off-the-shelf CubeSat systems and structures" – a good instinct, and one that makes the difference between an instrument that flies and one that stays in a lab.
 
@@ -162,7 +162,7 @@ This is where payload ambitions meet the bus, and it is worth doing the arithmet
 - **Thermal.** Payload dissipation goes somewhere, and payload temperature requirements are often tighter than anything else on the spacecraft. Both directions of this coupling need to be in the thermal model from the start. See [Thermal – Interaction with Other Subsystems](thermal.md#thermal-interaction-with-other-subsystems).
 - **Mass and volume.** Payload mass fraction is a good sanity check on a design: if the payload is a small fraction of the total, ask whether the form factor is right.
 - **Data.** The data budget – generated per orbit versus downlinked per orbit – is as binding as power, and less often tracked. See [Systems Engineering – Budgets and Margins](systems-engineering.md#budgets-and-margins).
-- **Pointing.** Tighter pointing requirements cascade into ADCS cost, mass and power faster than almost anything else. Check whether you need pointing *accuracy* or merely pointing *knowledge* – see [GNC – Turning objectives into requirements](gnc.md#turning-objectives-into-requirements).
+- **Pointing.** Tighter pointing requirements cascade into [ADCS](../references/glossary.md#adcs) cost, mass and power faster than almost anything else. Check whether you need pointing *accuracy* or merely pointing *knowledge* – see [GNC – Turning objectives into requirements](gnc.md#turning-objectives-into-requirements).
 
 **Performance versus survivability** is the recurring trade. A payload optimized for maximum performance may need power, pointing and thermal conditions the bus can only occasionally provide. One optimized for robustness collects less but collects it reliably, for longer. On a first mission, robustness usually wins on total science return.
 
@@ -196,7 +196,7 @@ Ground calibration shifts during launch and drifts in orbit, so plan for on-orbi
 - **Celestial references** – the Moon, bright stars and the deep-space background are stable, well-characterized targets.
 - **Vicarious calibration** – imaging well-instrumented ground sites with known reflectance.
 - **Cross-calibration** against an established instrument observing the same target.
-- **Commissioning campaign.** Budget time for this. The first weeks in orbit should be spent characterizing the instrument as it actually is, not assuming it matches the lab.
+- **[Commissioning](../references/glossary.md#commissioning) campaign.** Budget time for this. The first weeks in orbit should be spent characterizing the instrument as it actually is, not assuming it matches the lab.
 
 ### Drift and degradation
 
