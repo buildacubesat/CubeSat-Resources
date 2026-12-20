@@ -31,7 +31,7 @@ Note also what is *intermittently* present – a pager transmitter or a nearby r
 
 ### Evolution over a mission
 
-Ground segment needs change shape over time. During **LEOP and commissioning** you want maximum coverage and staffed operations – this is when losing contact is most likely and most damaging. During **nominal operations** you want automation, because a human attending four passes a day for two years does not happen. Toward **end of life** you want the archive to be complete and the data published.
+Ground segment needs change shape over time. During **[LEOP](../references/glossary.md#leop) and commissioning** you want maximum coverage and staffed operations – this is when losing contact is most likely and most damaging. During **nominal operations** you want automation, because a human attending four passes a day for two years does not happen. Toward **end of life** you want the archive to be complete and the data published.
 
 Build the automated path early. A ground segment that only works with a person driving it will quietly stop working a few months in.
 
@@ -39,7 +39,7 @@ Build the automated path early. A ground segment that only works with a person d
 
 ### Antenna choice
 
-- **Omnidirectional / low-gain** – turnstile, Lindenblad, QFH, or a simple dipole. No tracking hardware, no pointing, always receiving. Gain is low, so this works for strong beacons and for missions with generous [link margin](../references/glossary.md#link-margin). An excellent starting point: a fixed antenna and an SDR will hear plenty of CubeSats.
+- **Omnidirectional / low-gain** – turnstile, Lindenblad, QFH, or a simple dipole. No tracking hardware, no pointing, always receiving. Gain is low, so this works for strong beacons and for missions with generous [link margin](../references/glossary.md#link-margin). An excellent starting point: a fixed antenna and an [SDR](../references/glossary.md#sdr) will hear plenty of CubeSats.
 - **Directional / high-gain** – Yagi, cross-Yagi, helical, or a dish. Much more gain, and therefore much more link margin, but requires a [rotator](../references/glossary.md#rotator) and accurate tracking. Cross-Yagis with a phasing harness give switchable circular polarization, which is what you want for a tumbling spacecraft.
 - **Dishes** – necessary at S-band and above, where the wavelength makes reasonable gain achievable in a manageable aperture.
 
@@ -117,7 +117,7 @@ Steps 3 and 4 can follow after launch if they have to. Step 1 effectively cannot
 
 ### Decoding software
 
-The single most useful piece of software in this space is **gr-satellites**, a GNU Radio out-of-tree module collecting telemetry decoders for most amateur satellites in orbit. It handles [AX.25](../references/glossary.md#ax25), the GomSpace NanoCom U482C and AX100 modems, CCSDS stack components, the AO-40 protocol used by FUNcube, and many satellite-specific formats – and it can reassemble files such as JPEG images and present telemetry as human-readable values. It is GPL-3.0 licensed.[^gr-satellites]
+The single most useful piece of software in this space is **gr-satellites**, a GNU Radio out-of-tree module collecting telemetry decoders for most amateur satellites in orbit. It handles [AX.25](../references/glossary.md#ax25), the GomSpace NanoCom U482C and AX100 modems, [CCSDS](../references/glossary.md#ccsds) stack components, the AO-40 protocol used by FUNcube, and many satellite-specific formats – and it can reassemble files such as JPEG images and present telemetry as human-readable values. It is GPL-3.0 licensed.[^gr-satellites]
 
 **SatDump** is the other broadly useful tool, handling a wide range of satellite data processing pipelines.
 
@@ -141,7 +141,7 @@ Uplink is the dangerous direction. Everything on this side can be redone; a bad 
 - **Verify uplink Doppler correction** – see above.
 - **Sufficient uplink power.** The link is asymmetric: your ground transmitter can be far more powerful than the spacecraft's, which is why uplink usually closes more easily. But the spacecraft's receive antenna is omnidirectional and possibly shadowed by its own structure.
 - **Confirm, don't assume.** Require acknowledgement for every command, and never assume a command was received because you transmitted it.
-- **Authenticate the command link.** An unauthenticated uplink means anyone with a transmitter and your published format can command your spacecraft – and your format is public, because it is in your IARU coordination and probably in a paper. Authentication (proving who sent a command) is distinct from encryption (hiding what it says), and it is the more important of the two here. Telecommand is also treated separately from ordinary amateur traffic by at least some regulators: in the US, a space telecommand station "may transmit special codes intended to obscure the meaning of telecommand messages to the station in space operation", which is an explicit carve-out from the general prohibition on obscured amateur communications.[^fcc-telecommand] Check your own administration's rule rather than assuming either way. The implementation belongs on the spacecraft – see [Flight Software – Commands](flight-software.md#commands).
+- **Authenticate the command link.** An unauthenticated uplink means anyone with a transmitter and your published format can command your spacecraft – and your format is public, because it is in your IARU coordination and probably in a paper. Authentication (proving who sent a command) is distinct from encryption (hiding what it says), and it is the more important of the two here. [Telecommand](../references/glossary.md#telecommand) is also treated separately from ordinary amateur traffic by at least some regulators: in the US, a space telecommand station "may transmit special codes intended to obscure the meaning of telecommand messages to the station in space operation", which is an explicit carve-out from the general prohibition on obscured amateur communications.[^fcc-telecommand] Check your own administration's rule rather than assuming either way. The implementation belongs on the spacecraft – see [Flight Software – Commands](flight-software.md#commands).
 - **Keep a manual path.** However automated operations become, retain the ability to hand-craft and send a single command.
 
 ## Data Handling and Archiving
@@ -202,7 +202,7 @@ The most common early-operations failures are mundane: uplink Doppler not correc
 - **SDR receivers** (RTL-SDR, Airspy, LimeSDR, HackRF, Adalm-Pluto, USRP) – from very low-cost monitoring to [full-duplex](../references/glossary.md#duplex-half-full) RF work. The RTL-SDR v3 is the SatNOGS reference radio and is entirely adequate to start with.
 - **Low-noise amplifiers (LNA)** – mast-mounted LNAs are critical for UHF/VHF CubeSat downlinks with modest antennas.
 - **Band-pass and SAW filters** – reduce out-of-band interference, especially important in urban RF environments.
-- **Timing sources** (GPSDO, GNSS receivers) – accurate frequency and time references for Doppler correction and [coherent reception](../references/glossary.md#coherent-non-coherent-detection).
+- **Timing sources** (GPSDO, [GNSS](../references/glossary.md#gnss) receivers) – accurate frequency and time references for Doppler correction and [coherent reception](../references/glossary.md#coherent-non-coherent-detection).
 - **Single-board computers** (Raspberry Pi, x86 mini PCs) – common platforms for headless Linux ground stations and remote SDR stacks.
 
 <!-- CSR-RESOURCES:START dev-ground-segment-rotators -->
