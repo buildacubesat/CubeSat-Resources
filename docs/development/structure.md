@@ -167,7 +167,7 @@ Every enclosed volume must be able to vent during ascent, or the trapped air wil
 
 The CDS specifies the outside of a CubeSat and says nothing about the inside. In that vacuum, the community converged on a **[PC/104](../references/glossary.md#pc104)**-derived board stack, popularized by the Pumpkin CubeSat Kit: boards roughly **90 × 96 mm** carrying a 104-pin stacking header, mounted on standoffs so that each board's connector mates with the one below.
 
-The advantages are why almost every COTS CubeSat board you can buy uses it. Boards from different vendors physically stack; the bus is available at every level; and adding a subsystem is mechanically trivial.
+The advantages are why almost every [COTS](../references/glossary.md#cots) CubeSat board you can buy uses it. Boards from different vendors physically stack; the bus is available at every level; and adding a subsystem is mechanically trivial.
 
 The disadvantages are as concrete, and worth knowing before you commit:
 
