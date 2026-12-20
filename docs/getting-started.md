@@ -79,22 +79,21 @@ Formal programs use NASA's Pre-Phase A through Phase F or the ECSS equivalent. A
 - [ ] Funding is secured
 - [ ] Mission requirements baselined
 - [ ] Preliminary Design Review ([PDR](references/glossary.md#pdr)) completed
-- [ ] Critical Design Review ([CDR](references/glossary.md#cdr)) completed
 - [ ] Frequency coordination and license applications submitted
 - [ ] Export control implications identified
 - [ ] End-of-life and debris mitigation plan documented
-- [ ] Flight/qualification hardware procured
-- [ ] Flight/qualification hardware tested
-- [ ] Flatsat testing completed
-- [ ] Functional tests performed at system level
-- [ ] Environmental tests performed at system level
 - [ ] Launch service provider selected and contract signed
 - [ ] Interface Control Document ([ICD](references/glossary.md#icd)) baselined with the launch provider
+- [ ] Critical Design Review ([CDR](references/glossary.md#cdr)) completed
+- [ ] Flight/qualification hardware procured
+- [ ] Flatsat testing completed
+- [ ] Flight/qualification hardware tested
+- [ ] Functional tests performed at system level
+- [ ] Environmental tests performed at system level
 - [ ] Ground station operational and tracking other satellites
 - [ ] Mission insurance policy secured (optional)
 - [ ] All regulatory approvals granted
 - [ ] Flight ready
-- [ ] Launch opportunity is secured
 - [ ] Delivered to the launch site
 - [ ] Launched
 - [ ] Commissioned
@@ -166,7 +165,7 @@ See [Ground Segment](development/ground-segment.md) and [Preparing for LEOP](dev
 
 Rough orders of magnitude, excluding labor and assuming current launch pricing:
 
-| Type | Typical range |
+| Type | Typical range (USD) |
 | :---- | :---- |
 | Academic 1U–3U, largely in-house, sponsored or donated launch | tens of thousands |
 | Academic or small-commercial 3U–6U, sourced bus, purchased rideshare | low hundreds of thousands to ~1 million |
