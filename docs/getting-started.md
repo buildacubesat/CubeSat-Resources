@@ -159,7 +159,7 @@ Once deployed you begin commissioning: acquiring the signal, establishing two-wa
 
 Plan time, money and people for this. Missions run from a few months to several years, and operations need someone available to take passes, including at inconvenient hours during [LEOP](references/glossary.md#leop). Two things pay for themselves before launch: rehearsing the first days with your flatsat and your ground station, and publishing your beacon format so the [SatNOGS](references/glossary.md#satnogs) community can help you find your satellite. Many missions have been first detected by a stranger.
 
-See [Ground Segment](development/ground-segment.md) and [Preparing for LEOP](development/launch.md#preparing-for-leop).
+See [Mission Operations](development/operations.md) for the whole phase, from the operations manual to end of life, along with [Ground Segment](development/ground-segment.md) and [Preparing for LEOP](development/launch.md#preparing-for-leop).
 
 ## Budget Expectations
 
