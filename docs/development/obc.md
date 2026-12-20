@@ -66,6 +66,10 @@ Alongside that:
 <!-- CSR-RESOURCES:START dev-obc-mcu-selection -->
 - **[NASA State of the Art – Small Spacecraft Avionics](https://www.nasa.gov/wp-content/uploads/2026/05/8-smallsat-avionics-2026-final.pdf)** `PDF` – Chapter 8 of NASA's small spacecraft survey, rewritten in 2026. Covers processor classes, memory technologies, radiation effects and mitigation, onboard AI, and a state-of-the-art table of commercially available avionics with TID ratings
 - **[PyCubed: An Open-Source, Radiation-Tested CubeSat Platform](https://rexlab.ri.cmu.edu/papers/PyCubed-SmallSat.pdf)** `PDF` – Documents a full COTS radiation screening campaign, with per-part TID results and the test method used
+- **[Radiation Effects & EEE Parts Selection](https://www.nasa.gov/wp-content/uploads/2024/11/2024-learn-forum-11-radiation-and-parts-selection.pdf)** `PDF` – Michael Campola, NASA Goddard, SmallSat LEARN Forum, November 2024. Slides on choosing parts for a small satellite: define the environment first, treat total dose and single-event effects separately, do not rely on flight heritage alone, and assume destructive latch-up unless evidence rules it out. Free PDF
+- **[Recommendations on Use of Commercial-Off-The-Shelf (COTS) Electrical, Electronic, and Electromechanical (EEE) Parts for NASA Missions](https://ntrs.nasa.gov/citations/20205011579)** `Link` – NASA Engineering and Safety Center, NASA/TM-20205011579, 2020. Independent assessment of how NASA centers use commercial parts across mission risk classes: current practice, best practice and lessons learned. Free PDF
+- **[PyCubed hardware](https://github.com/pycubed/hardware)** `Link` – Layout design files for the PyCubed PC/104 mainboard, the hardware behind the paper above
+- **[OreSat C3 card](https://github.com/oresat/oresat-c3-hardware)** `Link` – Portland State Aerospace Society's flight computer and radio card, designed in KiCad: an Octavo OSD335x Cortex-A8 module, UHF and L-band radios and a radiation-tolerant watchdog. An earlier version flew on OreSat0. Open source (CERN-OHL-S v2)
 <!-- CSR-RESOURCES:END dev-obc-mcu-selection -->
 
 ## Single-Board Computers (SBCs)
