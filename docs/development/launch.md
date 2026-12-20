@@ -199,10 +199,13 @@ The gap between handover and first contact is often two to four months, during w
 - **Get the ground segment fully automated and tested**, because the days after deployment are when you least want to be debugging a rotator.
 - **Write and rehearse contingency procedures** – no signal, tumbling faster than expected, safe mode on first contact.
 - **Publish your beacon format** so the [SatNOGS](../references/glossary.md#satnogs) community can help find you.
+- **Register with space surveillance** so that conjunction warnings reach you from the first day. See [Mission Operations – Conjunction Warnings](operations.md#conjunction-warnings).
+
+What happens after deployment is on [Mission Operations](operations.md).
 
 ## End of Life
 
-Worth planning during design rather than at the end:
+Worth planning during design rather than at the end. Carrying it out is covered on [Mission Operations – End-of-Life Operations](operations.md#end-of-life-operations).
 
 - **Passivation** – discharging batteries and de-energizing the spacecraft so it cannot explode or fragment. Increasingly a licensing requirement, and it needs to be a commandable function that actually works.
 - **Deorbit compliance** – see the debris rules above. If your orbit does not decay in time, the mitigation is hardware and must be in the design from the start. Note that ESA now also asks for a **probability** of successful disposal, not merely a plan, which makes the reliability of the deorbit mechanism part of the argument.[^esa-sdm]
