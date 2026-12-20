@@ -31,10 +31,10 @@ CubeSat missions and open-source satellite projects with public schematics, soft
 - [Project Shadow Flight](https://github.com/bytecod3/Project-Shadow-Flight) (in development, not launched yet. [Landing page](https://bytecod3.github.io/Project-Shadow-Flight/))
 - [PROVES](https://github.com/proveskit) (kit, flown on multiple missions)
 - [PWSat](https://github.com/PW-Sat2) ([landing page](https://ska.pw.edu.pl/article/pwsat))
-- [PyCubed-Mini](https://github.com/PyCubed-Mini) (1P PocketQube platform, CMU RExLab; first flown as PROMETHEUS-1, Jan 2025)
 - [PyCubed](https://pycubed.org/) (OSHW EPS and OBC, flown on multiple missions)
-- [REALOP](https://github.com/Space-and-Satellite-Systems-UC-Davis) (in development, not launched yet. [Orbital Platform OBC](https://github.com/uwu64/orbital-platform), [landing page](https://www.spacesystemsclub.org/))
+- [PyCubed-Mini](https://github.com/PyCubed-Mini) (1P PocketQube platform, CMU RExLab; first flown as PROMETHEUS-1, Jan 2025)
 - [Quetzal-1](https://github.com/danalvarez/gr-quetzal1) ([landing page](https://www.uvg.edu.gt/cubesat-en/))
+- [REALOP](https://github.com/Space-and-Satellite-Systems-UC-Davis) (in development, not launched yet. [Orbital Platform OBC](https://github.com/uwu64/orbital-platform), [landing page](https://www.spacesystemsclub.org/))
 - [RGSat](https://www.youtube.com/@RGSAT) (development stalled, not launched yet)
 - [SAMWISE](https://github.com/stanford-ssi)
 - [SanoSat-1](https://github.com/orionspacenepal)
@@ -64,7 +64,7 @@ CubeSat missions and open-source satellite projects with public schematics, soft
 ## SatNOGS Dashboard
 Collection of current and past Grafana mission dashboards: [SatNOGS Dashboards](https://dashboard.satnogs.org/). Some are very helpful for getting a sense of real-world mission data:
 - [AAUSAT4](https://dashboard.satnogs.org/d/QGujdBBZk/aausat4?orgId=1&from=now-10y&to=now&timezone=browser)
-- [COSMO](https://dashboard.satnogs.org/d/bfhvxrnomp91ca/cosmo?orgId=1&from=now-)
+- [COSMO](https://dashboard.satnogs.org/d/bfhvxrnomp91ca/cosmo?orgId=1)
 - [GASPACS](https://dashboard.satnogs.org/d/u0rmzSx7k/gaspacs?orgId=1&from=2022-01-26T00:00:00.000Z&to=2022-05-28T00:00:00.000Z&timezone=utc)
 - [QMR-KWT 2](https://dashboard.satnogs.org/d/efgl2md8iap6oa/qmr-qwt-2?orgId=1&from=now-2d&to=now&timezone=utc&var-suid=67291&var-filter=)
 - [UMKA-1](https://dashboard.satnogs.org/d/ffc0ehd32qfpcc/umka-1?orgId=1&from=2021-01-30T04:28:17.186Z&to=2029-02-01T04:28:17.186Z&timezone=utc&var-suid=57172&var-filter=)
