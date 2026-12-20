@@ -8,7 +8,7 @@ Most CubeSats fly without propulsion, and most of them are right to. A propulsio
 
 The reasons a CubeSat carries propulsion, roughly in order of how often they decide it:
 
-- **Disposal compliance.** The five-year disposal rules now applied by the FCC and ESA put the commonly available 500–600 km sun-synchronous orbit on the wrong side of the line for a passive CubeSat. Lowering perigee at end of mission is one of the ways to comply; a drag device or a lower drop-off orbit are the others. See [Qualification and Launch – Space debris mitigation](launch.md#space-debris-mitigation).
+- **Disposal compliance.** The five-year disposal rules now applied by the [FCC](../references/glossary.md#fcc) and ESA put the commonly available 500–600 km sun-synchronous orbit on the wrong side of the line for a passive CubeSat. Lowering perigee at end of mission is one of the ways to comply; a drag device or a lower drop-off orbit are the others. See [Qualification and Launch – Space debris mitigation](launch.md#space-debris-mitigation).
 - **Orbit maintenance and lifetime.** A CubeSat deployed low – from the ISS at 400–420 km, for instance – decays in months to a couple of years. Propulsion can buy back lifetime, at the cost of carrying the propellant to do it.
 - **Phasing and constellation deployment.** Several spacecraft released from the same deployer share an orbit; spreading them around it needs a small delta-v applied at the right time, or a long wait for differential drag to do it slowly.
 - **Collision avoidance.** Operators of large constellations increasingly expect other objects near them to be able to maneuver, and some regulators are beginning to ask.
