@@ -44,5 +44,8 @@ Mechanical assembly, electrical integration, simulation, functional testing, and
 [**Qualification and Launch**](launch.md)  
 Turning test evidence into a delivery package, procuring a launch, insurance, licensing, debris rules, deployers, delivery and end of life.
 
+[**Mission Operations**](operations.md)  
+Preparing to operate, the first days in orbit, commissioning, routine passes, anomaly response, conjunction warnings and end-of-life operations.
+
 [**Tools and Helpers**](tools.md)  
 Practical tools, jigs, fixtures, instruments, software and budget templates used during development and assembly.
